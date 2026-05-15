@@ -1,0 +1,30 @@
+occupation_title,soc_code_raw,employment_change_pct,soc_code
+      General and operations managers,11-1021,4.4,11-1021.00
+        Human resources specialists,13-1071,6.2,13-1071.00
+      Market research analysts and marketing specialists,13-1161,6.7,13-1161.00
+      Accountants and auditors,13-2011,4.6,13-2011.00
+        Financial and investment analysts,13-2051,5.7,13-2051.00
+        Software developers,15-1252,15.8,15-1252.00
+"        Child, family, and school social workers",21-1021,3.4,21-1021.00
+      Paralegals and legal assistants,23-2011,0.2,23-2011.00
+"        Elementary school teachers, except special education",25-2021,-2.0,25-2021.00
+        Graphic designers,27-1024,2.1,27-1024.00
+      Registered nurses,29-1141,4.9,29-1141.00
+      Medical records specialists,29-2072,7.1,29-2072.00
+      Home health and personal care aides,31-1120,17.0,31-1120.00
+        Security guards,33-9032,0.4,33-9032.00
+      Fast food and counter workers,35-3023,6.1,35-3023.00
+      Childcare workers,39-9011,-2.9,39-9011.00
+      Retail salespersons,41-2031,-0.5,41-2031.00
+"      Sales representatives of services, except advertising, insurance, financial services, and travel",41-3091,3.1,41-3091.00
+"      Bookkeeping, accounting, and auditing clerks",43-3031,-5.8,43-3031.00
+      Customer service representatives,43-4051,-5.5,43-4051.00
+"      Secretaries and administrative assistants, except legal, medical, and executive",43-6014,-1.6,43-6014.00
+      Construction laborers,47-2061,7.3,47-2061.00
+      Electricians,47-2111,9.5,47-2111.00
+"        Plumbers, pipefitters, and steamfitters",47-2152,4.5,47-2152.00
+        Automotive service technicians and mechanics,49-3023,4.2,49-3023.00
+        Heavy and tractor-trailer truck drivers,53-3032,4.0,53-3032.00
+        Stockers and order fillers,53-7065,8.5,53-7065.00
+Data Scientists (proxy for Junior Data Analyst),,33.5,15-2051.01
+Project Management Specialists (proxy for Project Manager),,5.6,11-9199.01

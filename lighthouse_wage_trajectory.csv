@@ -1,0 +1,822 @@
+occupation_name,collar_type,year,wage,scenario,data_type
+Accountant,White Collar,2024,81680.0,Baseline,Projected
+Accountant,White Collar,2025,83069.0,Baseline,Projected
+Accountant,White Collar,2026,84738.0,Baseline,Projected
+Accountant,White Collar,2027,86408.0,Baseline,Projected
+Accountant,White Collar,2028,88077.0,Baseline,Projected
+Accountant,White Collar,2029,89746.0,Baseline,Projected
+Accountant,White Collar,2030,91416.0,Baseline,Projected
+Accountant,White Collar,2015,67190.0,Historical,Historical
+Accountant,White Collar,2018,70500.0,Historical,Historical
+Accountant,White Collar,2020,73560.0,Historical,Historical
+Accountant,White Collar,2021,77250.0,Historical,Historical
+Accountant,White Collar,2022,78000.0,Historical,Historical
+Accountant,White Collar,2023,79880.0,Historical,Historical
+Accountant,White Collar,2024,81680.0,Historical,Historical
+Accountant,White Collar,2024,81680.0,Optimistic,Projected
+Accountant,White Collar,2025,85577.0,Optimistic,Projected
+Accountant,White Collar,2026,87297.0,Optimistic,Projected
+Accountant,White Collar,2027,89017.0,Optimistic,Projected
+Accountant,White Collar,2028,90737.0,Optimistic,Projected
+Accountant,White Collar,2029,92457.0,Optimistic,Projected
+Accountant,White Collar,2030,94176.0,Optimistic,Projected
+Accountant,White Collar,2024,81680.0,Pessimistic,Projected
+Accountant,White Collar,2025,77337.0,Pessimistic,Projected
+Accountant,White Collar,2026,78891.0,Pessimistic,Projected
+Accountant,White Collar,2027,80445.0,Pessimistic,Projected
+Accountant,White Collar,2028,82000.0,Pessimistic,Projected
+Accountant,White Collar,2029,83554.0,Pessimistic,Projected
+Accountant,White Collar,2030,85108.0,Pessimistic,Projected
+Administrative Assistant,Blue Collar,2024,46290.0,Baseline,Projected
+Administrative Assistant,Blue Collar,2025,42223.0,Baseline,Projected
+Administrative Assistant,Blue Collar,2026,43429.0,Baseline,Projected
+Administrative Assistant,Blue Collar,2027,44636.0,Baseline,Projected
+Administrative Assistant,Blue Collar,2028,45843.0,Baseline,Projected
+Administrative Assistant,Blue Collar,2029,47049.0,Baseline,Projected
+Administrative Assistant,Blue Collar,2030,48256.0,Baseline,Projected
+Administrative Assistant,Blue Collar,2015,33910.0,Historical,Historical
+Administrative Assistant,Blue Collar,2018,36630.0,Historical,Historical
+Administrative Assistant,Blue Collar,2020,38850.0,Historical,Historical
+Administrative Assistant,Blue Collar,2021,37880.0,Historical,Historical
+Administrative Assistant,Blue Collar,2022,41000.0,Historical,Historical
+Administrative Assistant,Blue Collar,2023,44280.0,Historical,Historical
+Administrative Assistant,Blue Collar,2024,46290.0,Historical,Historical
+Administrative Assistant,Blue Collar,2024,46290.0,Optimistic,Projected
+Administrative Assistant,Blue Collar,2025,44908.0,Optimistic,Projected
+Administrative Assistant,Blue Collar,2026,46191.0,Optimistic,Projected
+Administrative Assistant,Blue Collar,2027,47475.0,Optimistic,Projected
+Administrative Assistant,Blue Collar,2028,48758.0,Optimistic,Projected
+Administrative Assistant,Blue Collar,2029,50041.0,Optimistic,Projected
+Administrative Assistant,Blue Collar,2030,51324.0,Optimistic,Projected
+Administrative Assistant,Blue Collar,2024,46290.0,Pessimistic,Projected
+Administrative Assistant,Blue Collar,2025,38764.0,Pessimistic,Projected
+Administrative Assistant,Blue Collar,2026,39871.0,Pessimistic,Projected
+Administrative Assistant,Blue Collar,2027,40979.0,Pessimistic,Projected
+Administrative Assistant,Blue Collar,2028,42087.0,Pessimistic,Projected
+Administrative Assistant,Blue Collar,2029,43194.0,Pessimistic,Projected
+Administrative Assistant,Blue Collar,2030,44302.0,Pessimistic,Projected
+Auto Mechanic,Blue Collar,2024,49670.0,Baseline,Projected
+Auto Mechanic,Blue Collar,2025,50990.0,Baseline,Projected
+Auto Mechanic,Blue Collar,2026,52335.0,Baseline,Projected
+Auto Mechanic,Blue Collar,2027,53680.0,Baseline,Projected
+Auto Mechanic,Blue Collar,2028,55025.0,Baseline,Projected
+Auto Mechanic,Blue Collar,2029,56369.0,Baseline,Projected
+Auto Mechanic,Blue Collar,2030,57714.0,Baseline,Projected
+Auto Mechanic,Blue Collar,2015,37850.0,Historical,Historical
+Auto Mechanic,Blue Collar,2018,40710.0,Historical,Historical
+Auto Mechanic,Blue Collar,2020,44050.0,Historical,Historical
+Auto Mechanic,Blue Collar,2021,46880.0,Historical,Historical
+Auto Mechanic,Blue Collar,2022,46970.0,Historical,Historical
+Auto Mechanic,Blue Collar,2023,47770.0,Historical,Historical
+Auto Mechanic,Blue Collar,2024,49670.0,Historical,Historical
+Auto Mechanic,Blue Collar,2024,49670.0,Optimistic,Projected
+Auto Mechanic,Blue Collar,2025,52530.0,Optimistic,Projected
+Auto Mechanic,Blue Collar,2026,53916.0,Optimistic,Projected
+Auto Mechanic,Blue Collar,2027,55301.0,Optimistic,Projected
+Auto Mechanic,Blue Collar,2028,56686.0,Optimistic,Projected
+Auto Mechanic,Blue Collar,2029,58072.0,Optimistic,Projected
+Auto Mechanic,Blue Collar,2030,59457.0,Optimistic,Projected
+Auto Mechanic,Blue Collar,2024,49670.0,Pessimistic,Projected
+Auto Mechanic,Blue Collar,2025,47472.0,Pessimistic,Projected
+Auto Mechanic,Blue Collar,2026,48724.0,Pessimistic,Projected
+Auto Mechanic,Blue Collar,2027,49976.0,Pessimistic,Projected
+Auto Mechanic,Blue Collar,2028,51228.0,Pessimistic,Projected
+Auto Mechanic,Blue Collar,2029,52480.0,Pessimistic,Projected
+Auto Mechanic,Blue Collar,2030,53732.0,Pessimistic,Projected
+Bookkeeping Clerk,White Collar,2024,49210.0,Baseline,Projected
+Bookkeeping Clerk,White Collar,2025,44756.0,Baseline,Projected
+Bookkeeping Clerk,White Collar,2026,45957.0,Baseline,Projected
+Bookkeeping Clerk,White Collar,2027,47159.0,Baseline,Projected
+Bookkeeping Clerk,White Collar,2028,48361.0,Baseline,Projected
+Bookkeeping Clerk,White Collar,2029,49563.0,Baseline,Projected
+Bookkeeping Clerk,White Collar,2030,50765.0,Baseline,Projected
+Bookkeeping Clerk,White Collar,2015,37250.0,Historical,Historical
+Bookkeeping Clerk,White Collar,2018,40240.0,Historical,Historical
+Bookkeeping Clerk,White Collar,2020,42410.0,Historical,Historical
+Bookkeeping Clerk,White Collar,2021,45560.0,Historical,Historical
+Bookkeeping Clerk,White Collar,2022,45860.0,Historical,Historical
+Bookkeeping Clerk,White Collar,2023,47440.0,Historical,Historical
+Bookkeeping Clerk,White Collar,2024,49210.0,Historical,Historical
+Bookkeeping Clerk,White Collar,2024,49210.0,Optimistic,Projected
+Bookkeeping Clerk,White Collar,2025,48161.0,Optimistic,Projected
+Bookkeeping Clerk,White Collar,2026,49454.0,Optimistic,Projected
+Bookkeeping Clerk,White Collar,2027,50747.0,Optimistic,Projected
+Bookkeeping Clerk,White Collar,2028,52041.0,Optimistic,Projected
+Bookkeeping Clerk,White Collar,2029,53334.0,Optimistic,Projected
+Bookkeeping Clerk,White Collar,2030,54627.0,Optimistic,Projected
+Bookkeeping Clerk,White Collar,2024,49210.0,Pessimistic,Projected
+Bookkeeping Clerk,White Collar,2025,40071.0,Pessimistic,Projected
+Bookkeeping Clerk,White Collar,2026,41147.0,Pessimistic,Projected
+Bookkeeping Clerk,White Collar,2027,42223.0,Pessimistic,Projected
+Bookkeeping Clerk,White Collar,2028,43299.0,Pessimistic,Projected
+Bookkeeping Clerk,White Collar,2029,44375.0,Pessimistic,Projected
+Bookkeeping Clerk,White Collar,2030,45451.0,Pessimistic,Projected
+Childcare Worker,Blue Collar,2024,32050.0,Baseline,Projected
+Childcare Worker,Blue Collar,2025,31770.0,Baseline,Projected
+Childcare Worker,Blue Collar,2026,33038.0,Baseline,Projected
+Childcare Worker,Blue Collar,2027,34305.0,Baseline,Projected
+Childcare Worker,Blue Collar,2028,35573.0,Baseline,Projected
+Childcare Worker,Blue Collar,2029,36841.0,Baseline,Projected
+Childcare Worker,Blue Collar,2030,38108.0,Baseline,Projected
+Childcare Worker,Blue Collar,2015,20320.0,Historical,Historical
+Childcare Worker,Blue Collar,2018,23240.0,Historical,Historical
+Childcare Worker,Blue Collar,2020,25460.0,Historical,Historical
+Childcare Worker,Blue Collar,2021,27490.0,Historical,Historical
+Childcare Worker,Blue Collar,2022,28520.0,Historical,Historical
+Childcare Worker,Blue Collar,2023,30370.0,Historical,Historical
+Childcare Worker,Blue Collar,2024,32050.0,Historical,Historical
+Childcare Worker,Blue Collar,2024,32050.0,Optimistic,Projected
+Childcare Worker,Blue Collar,2025,33074.0,Optimistic,Projected
+Childcare Worker,Blue Collar,2026,34393.0,Optimistic,Projected
+Childcare Worker,Blue Collar,2027,35713.0,Optimistic,Projected
+Childcare Worker,Blue Collar,2028,37033.0,Optimistic,Projected
+Childcare Worker,Blue Collar,2029,38352.0,Optimistic,Projected
+Childcare Worker,Blue Collar,2030,39672.0,Optimistic,Projected
+Childcare Worker,Blue Collar,2024,32050.0,Pessimistic,Projected
+Childcare Worker,Blue Collar,2025,29248.0,Pessimistic,Projected
+Childcare Worker,Blue Collar,2026,30415.0,Pessimistic,Projected
+Childcare Worker,Blue Collar,2027,31582.0,Pessimistic,Projected
+Childcare Worker,Blue Collar,2028,32749.0,Pessimistic,Projected
+Childcare Worker,Blue Collar,2029,33916.0,Pessimistic,Projected
+Childcare Worker,Blue Collar,2030,35083.0,Pessimistic,Projected
+Construction Laborer,Blue Collar,2024,46730.0,Baseline,Projected
+Construction Laborer,Blue Collar,2025,46784.0,Baseline,Projected
+Construction Laborer,Blue Collar,2026,48388.0,Baseline,Projected
+Construction Laborer,Blue Collar,2027,49992.0,Baseline,Projected
+Construction Laborer,Blue Collar,2028,51597.0,Baseline,Projected
+Construction Laborer,Blue Collar,2029,53201.0,Baseline,Projected
+Construction Laborer,Blue Collar,2030,54805.0,Baseline,Projected
+Construction Laborer,Blue Collar,2015,31910.0,Historical,Historical
+Construction Laborer,Blue Collar,2018,35800.0,Historical,Historical
+Construction Laborer,Blue Collar,2020,37890.0,Historical,Historical
+Construction Laborer,Blue Collar,2021,37770.0,Historical,Historical
+Construction Laborer,Blue Collar,2022,40750.0,Historical,Historical
+Construction Laborer,Blue Collar,2023,45300.0,Historical,Historical
+Construction Laborer,Blue Collar,2024,46730.0,Historical,Historical
+Construction Laborer,Blue Collar,2024,46730.0,Optimistic,Projected
+Construction Laborer,Blue Collar,2025,48197.0,Optimistic,Projected
+Construction Laborer,Blue Collar,2026,49849.0,Optimistic,Projected
+Construction Laborer,Blue Collar,2027,51502.0,Optimistic,Projected
+Construction Laborer,Blue Collar,2028,53155.0,Optimistic,Projected
+Construction Laborer,Blue Collar,2029,54808.0,Optimistic,Projected
+Construction Laborer,Blue Collar,2030,56460.0,Optimistic,Projected
+Construction Laborer,Blue Collar,2024,46730.0,Pessimistic,Projected
+Construction Laborer,Blue Collar,2025,43556.0,Pessimistic,Projected
+Construction Laborer,Blue Collar,2026,45049.0,Pessimistic,Projected
+Construction Laborer,Blue Collar,2027,46543.0,Pessimistic,Projected
+Construction Laborer,Blue Collar,2028,48037.0,Pessimistic,Projected
+Construction Laborer,Blue Collar,2029,49530.0,Pessimistic,Projected
+Construction Laborer,Blue Collar,2030,51024.0,Pessimistic,Projected
+Customer Service Representative,Blue Collar,2024,42830.0,Baseline,Projected
+Customer Service Representative,Blue Collar,2025,38845.0,Baseline,Projected
+Customer Service Representative,Blue Collar,2026,39898.0,Baseline,Projected
+Customer Service Representative,Blue Collar,2027,40951.0,Baseline,Projected
+Customer Service Representative,Blue Collar,2028,42004.0,Baseline,Projected
+Customer Service Representative,Blue Collar,2029,43057.0,Baseline,Projected
+Customer Service Representative,Blue Collar,2030,44110.0,Baseline,Projected
+Customer Service Representative,Blue Collar,2015,31720.0,Historical,Historical
+Customer Service Representative,Blue Collar,2018,33750.0,Historical,Historical
+Customer Service Representative,Blue Collar,2020,35830.0,Historical,Historical
+Customer Service Representative,Blue Collar,2021,36920.0,Historical,Historical
+Customer Service Representative,Blue Collar,2022,37780.0,Historical,Historical
+Customer Service Representative,Blue Collar,2023,39680.0,Historical,Historical
+Customer Service Representative,Blue Collar,2024,42830.0,Historical,Historical
+Customer Service Representative,Blue Collar,2024,42830.0,Optimistic,Projected
+Customer Service Representative,Blue Collar,2025,41315.0,Optimistic,Projected
+Customer Service Representative,Blue Collar,2026,42435.0,Optimistic,Projected
+Customer Service Representative,Blue Collar,2027,43555.0,Optimistic,Projected
+Customer Service Representative,Blue Collar,2028,44675.0,Optimistic,Projected
+Customer Service Representative,Blue Collar,2029,45795.0,Optimistic,Projected
+Customer Service Representative,Blue Collar,2030,46915.0,Optimistic,Projected
+Customer Service Representative,Blue Collar,2024,42830.0,Pessimistic,Projected
+Customer Service Representative,Blue Collar,2025,35662.0,Pessimistic,Projected
+Customer Service Representative,Blue Collar,2026,36629.0,Pessimistic,Projected
+Customer Service Representative,Blue Collar,2027,37596.0,Pessimistic,Projected
+Customer Service Representative,Blue Collar,2028,38562.0,Pessimistic,Projected
+Customer Service Representative,Blue Collar,2029,39529.0,Pessimistic,Projected
+Customer Service Representative,Blue Collar,2030,40496.0,Pessimistic,Projected
+Electrician,Blue Collar,2024,62350.0,Baseline,Projected
+Electrician,Blue Collar,2025,63855.0,Baseline,Projected
+Electrician,Blue Collar,2026,65068.0,Baseline,Projected
+Electrician,Blue Collar,2027,66280.0,Baseline,Projected
+Electrician,Blue Collar,2028,67492.0,Baseline,Projected
+Electrician,Blue Collar,2029,68705.0,Baseline,Projected
+Electrician,Blue Collar,2030,69917.0,Baseline,Projected
+Electrician,Blue Collar,2015,51880.0,Historical,Historical
+Electrician,Blue Collar,2018,55190.0,Historical,Historical
+Electrician,Blue Collar,2020,56900.0,Historical,Historical
+Electrician,Blue Collar,2021,60040.0,Historical,Historical
+Electrician,Blue Collar,2022,60240.0,Historical,Historical
+Electrician,Blue Collar,2023,61590.0,Historical,Historical
+Electrician,Blue Collar,2024,62350.0,Historical,Historical
+Electrician,Blue Collar,2024,62350.0,Optimistic,Projected
+Electrician,Blue Collar,2025,65784.0,Optimistic,Projected
+Electrician,Blue Collar,2026,67033.0,Optimistic,Projected
+Electrician,Blue Collar,2027,68282.0,Optimistic,Projected
+Electrician,Blue Collar,2028,69531.0,Optimistic,Projected
+Electrician,Blue Collar,2029,70780.0,Optimistic,Projected
+Electrician,Blue Collar,2030,72029.0,Optimistic,Projected
+Electrician,Blue Collar,2024,62350.0,Pessimistic,Projected
+Electrician,Blue Collar,2025,59449.0,Pessimistic,Projected
+Electrician,Blue Collar,2026,60578.0,Pessimistic,Projected
+Electrician,Blue Collar,2027,61707.0,Pessimistic,Projected
+Electrician,Blue Collar,2028,62835.0,Pessimistic,Projected
+Electrician,Blue Collar,2029,63964.0,Pessimistic,Projected
+Electrician,Blue Collar,2030,65093.0,Pessimistic,Projected
+Elementary School Teacher,Blue Collar,2024,62340.0,Baseline,Projected
+Elementary School Teacher,Blue Collar,2025,62705.0,Baseline,Projected
+Elementary School Teacher,Blue Collar,2026,63594.0,Baseline,Projected
+Elementary School Teacher,Blue Collar,2027,64483.0,Baseline,Projected
+Elementary School Teacher,Blue Collar,2028,65372.0,Baseline,Projected
+Elementary School Teacher,Blue Collar,2029,66262.0,Baseline,Projected
+Elementary School Teacher,Blue Collar,2030,67151.0,Baseline,Projected
+Elementary School Teacher,Blue Collar,2015,54890.0,Historical,Historical
+Elementary School Teacher,Blue Collar,2018,58230.0,Historical,Historical
+Elementary School Teacher,Blue Collar,2020,60940.0,Historical,Historical
+Elementary School Teacher,Blue Collar,2021,61400.0,Historical,Historical
+Elementary School Teacher,Blue Collar,2022,61690.0,Historical,Historical
+Elementary School Teacher,Blue Collar,2023,63680.0,Historical,Historical
+Elementary School Teacher,Blue Collar,2024,62340.0,Historical,Historical
+Elementary School Teacher,Blue Collar,2024,62340.0,Optimistic,Projected
+Elementary School Teacher,Blue Collar,2025,65277.0,Optimistic,Projected
+Elementary School Teacher,Blue Collar,2026,66203.0,Optimistic,Projected
+Elementary School Teacher,Blue Collar,2027,67129.0,Optimistic,Projected
+Elementary School Teacher,Blue Collar,2028,68055.0,Optimistic,Projected
+Elementary School Teacher,Blue Collar,2029,68980.0,Optimistic,Projected
+Elementary School Teacher,Blue Collar,2030,69906.0,Optimistic,Projected
+Elementary School Teacher,Blue Collar,2024,62340.0,Pessimistic,Projected
+Elementary School Teacher,Blue Collar,2025,57727.0,Pessimistic,Projected
+Elementary School Teacher,Blue Collar,2026,58546.0,Pessimistic,Projected
+Elementary School Teacher,Blue Collar,2027,59364.0,Pessimistic,Projected
+Elementary School Teacher,Blue Collar,2028,60183.0,Pessimistic,Projected
+Elementary School Teacher,Blue Collar,2029,61002.0,Pessimistic,Projected
+Elementary School Teacher,Blue Collar,2030,61820.0,Pessimistic,Projected
+Financial Analyst,White Collar,2024,101350.0,Baseline,Projected
+Financial Analyst,White Collar,2025,102715.0,Baseline,Projected
+Financial Analyst,White Collar,2026,105059.0,Baseline,Projected
+Financial Analyst,White Collar,2027,107404.0,Baseline,Projected
+Financial Analyst,White Collar,2028,109748.0,Baseline,Projected
+Financial Analyst,White Collar,2029,112093.0,Baseline,Projected
+Financial Analyst,White Collar,2030,114437.0,Baseline,Projected
+Financial Analyst,White Collar,2015,80310.0,Historical,Historical
+Financial Analyst,White Collar,2018,85660.0,Historical,Historical
+Financial Analyst,White Collar,2021,91580.0,Historical,Historical
+Financial Analyst,White Collar,2022,95080.0,Historical,Historical
+Financial Analyst,White Collar,2023,99010.0,Historical,Historical
+Financial Analyst,White Collar,2024,101350.0,Historical,Historical
+Financial Analyst,White Collar,2024,101350.0,Optimistic,Projected
+Financial Analyst,White Collar,2025,105817.0,Optimistic,Projected
+Financial Analyst,White Collar,2026,108232.0,Optimistic,Projected
+Financial Analyst,White Collar,2027,110647.0,Optimistic,Projected
+Financial Analyst,White Collar,2028,113063.0,Optimistic,Projected
+Financial Analyst,White Collar,2029,115478.0,Optimistic,Projected
+Financial Analyst,White Collar,2030,117893.0,Optimistic,Projected
+Financial Analyst,White Collar,2024,101350.0,Pessimistic,Projected
+Financial Analyst,White Collar,2025,95628.0,Pessimistic,Projected
+Financial Analyst,White Collar,2026,97810.0,Pessimistic,Projected
+Financial Analyst,White Collar,2027,99993.0,Pessimistic,Projected
+Financial Analyst,White Collar,2028,102176.0,Pessimistic,Projected
+Financial Analyst,White Collar,2029,104358.0,Pessimistic,Projected
+Financial Analyst,White Collar,2030,106541.0,Pessimistic,Projected
+Food Service Worker,Blue Collar,2024,30480.0,Baseline,Projected
+Food Service Worker,Blue Collar,2025,32686.0,Baseline,Projected
+Food Service Worker,Blue Collar,2026,34454.0,Baseline,Projected
+Food Service Worker,Blue Collar,2027,36222.0,Baseline,Projected
+Food Service Worker,Blue Collar,2028,37990.0,Baseline,Projected
+Food Service Worker,Blue Collar,2029,39758.0,Baseline,Projected
+Food Service Worker,Blue Collar,2030,41526.0,Baseline,Projected
+Food Service Worker,Blue Collar,2020,23860.0,Historical,Historical
+Food Service Worker,Blue Collar,2021,25100.0,Historical,Historical
+Food Service Worker,Blue Collar,2022,27930.0,Historical,Historical
+Food Service Worker,Blue Collar,2023,29540.0,Historical,Historical
+Food Service Worker,Blue Collar,2024,30480.0,Historical,Historical
+Food Service Worker,Blue Collar,2024,30480.0,Optimistic,Projected
+Food Service Worker,Blue Collar,2025,33673.0,Optimistic,Projected
+Food Service Worker,Blue Collar,2026,35495.0,Optimistic,Projected
+Food Service Worker,Blue Collar,2027,37316.0,Optimistic,Projected
+Food Service Worker,Blue Collar,2028,39137.0,Optimistic,Projected
+Food Service Worker,Blue Collar,2029,40959.0,Optimistic,Projected
+Food Service Worker,Blue Collar,2030,42780.0,Optimistic,Projected
+Food Service Worker,Blue Collar,2024,30480.0,Pessimistic,Projected
+Food Service Worker,Blue Collar,2025,30431.0,Pessimistic,Projected
+Food Service Worker,Blue Collar,2026,32077.0,Pessimistic,Projected
+Food Service Worker,Blue Collar,2027,33723.0,Pessimistic,Projected
+Food Service Worker,Blue Collar,2028,35369.0,Pessimistic,Projected
+Food Service Worker,Blue Collar,2029,37015.0,Pessimistic,Projected
+Food Service Worker,Blue Collar,2030,38661.0,Pessimistic,Projected
+Graphic Designer,White Collar,2024,61300.0,Baseline,Projected
+Graphic Designer,White Collar,2025,56495.0,Baseline,Projected
+Graphic Designer,White Collar,2026,57941.0,Baseline,Projected
+Graphic Designer,White Collar,2027,59387.0,Baseline,Projected
+Graphic Designer,White Collar,2028,60833.0,Baseline,Projected
+Graphic Designer,White Collar,2029,62279.0,Baseline,Projected
+Graphic Designer,White Collar,2030,63725.0,Baseline,Projected
+Graphic Designer,White Collar,2015,46900.0,Historical,Historical
+Graphic Designer,White Collar,2018,50370.0,Historical,Historical
+Graphic Designer,White Collar,2020,53380.0,Historical,Historical
+Graphic Designer,White Collar,2021,50710.0,Historical,Historical
+Graphic Designer,White Collar,2022,57990.0,Historical,Historical
+Graphic Designer,White Collar,2023,58910.0,Historical,Historical
+Graphic Designer,White Collar,2024,61300.0,Historical,Historical
+Graphic Designer,White Collar,2024,61300.0,Optimistic,Projected
+Graphic Designer,White Collar,2025,60161.0,Optimistic,Projected
+Graphic Designer,White Collar,2026,61701.0,Optimistic,Projected
+Graphic Designer,White Collar,2027,63241.0,Optimistic,Projected
+Graphic Designer,White Collar,2028,64781.0,Optimistic,Projected
+Graphic Designer,White Collar,2029,66321.0,Optimistic,Projected
+Graphic Designer,White Collar,2030,67860.0,Optimistic,Projected
+Graphic Designer,White Collar,2024,61300.0,Pessimistic,Projected
+Graphic Designer,White Collar,2025,51153.0,Pessimistic,Projected
+Graphic Designer,White Collar,2026,52462.0,Pessimistic,Projected
+Graphic Designer,White Collar,2027,53771.0,Pessimistic,Projected
+Graphic Designer,White Collar,2028,55081.0,Pessimistic,Projected
+Graphic Designer,White Collar,2029,56390.0,Pessimistic,Projected
+Graphic Designer,White Collar,2030,57699.0,Pessimistic,Projected
+HR Specialist,White Collar,2024,72910.0,Baseline,Projected
+HR Specialist,White Collar,2025,66996.0,Baseline,Projected
+HR Specialist,White Collar,2026,68297.0,Baseline,Projected
+HR Specialist,White Collar,2027,69599.0,Baseline,Projected
+HR Specialist,White Collar,2028,70901.0,Baseline,Projected
+HR Specialist,White Collar,2029,72202.0,Baseline,Projected
+HR Specialist,White Collar,2030,73504.0,Baseline,Projected
+HR Specialist,White Collar,2015,58350.0,Historical,Historical
+HR Specialist,White Collar,2018,60880.0,Historical,Historical
+HR Specialist,White Collar,2020,63490.0,Historical,Historical
+HR Specialist,White Collar,2021,62290.0,Historical,Historical
+HR Specialist,White Collar,2022,64240.0,Historical,Historical
+HR Specialist,White Collar,2023,67650.0,Historical,Historical
+HR Specialist,White Collar,2024,72910.0,Historical,Historical
+HR Specialist,White Collar,2024,72910.0,Optimistic,Projected
+HR Specialist,White Collar,2025,70515.0,Optimistic,Projected
+HR Specialist,White Collar,2026,71885.0,Optimistic,Projected
+HR Specialist,White Collar,2027,73255.0,Optimistic,Projected
+HR Specialist,White Collar,2028,74625.0,Optimistic,Projected
+HR Specialist,White Collar,2029,75995.0,Optimistic,Projected
+HR Specialist,White Collar,2030,77365.0,Optimistic,Projected
+HR Specialist,White Collar,2024,72910.0,Pessimistic,Projected
+HR Specialist,White Collar,2025,62200.0,Pessimistic,Projected
+HR Specialist,White Collar,2026,63409.0,Pessimistic,Projected
+HR Specialist,White Collar,2027,64617.0,Pessimistic,Projected
+HR Specialist,White Collar,2028,65826.0,Pessimistic,Projected
+HR Specialist,White Collar,2029,67034.0,Pessimistic,Projected
+HR Specialist,White Collar,2030,68242.0,Pessimistic,Projected
+Heavy Truck Driver,Blue Collar,2024,57440.0,Baseline,Projected
+Heavy Truck Driver,Blue Collar,2025,57122.0,Baseline,Projected
+Heavy Truck Driver,Blue Collar,2026,58960.0,Baseline,Projected
+Heavy Truck Driver,Blue Collar,2027,60797.0,Baseline,Projected
+Heavy Truck Driver,Blue Collar,2028,62634.0,Baseline,Projected
+Heavy Truck Driver,Blue Collar,2029,64472.0,Baseline,Projected
+Heavy Truck Driver,Blue Collar,2030,66309.0,Baseline,Projected
+Heavy Truck Driver,Blue Collar,2015,40260.0,Historical,Historical
+Heavy Truck Driver,Blue Collar,2018,43680.0,Historical,Historical
+Heavy Truck Driver,Blue Collar,2020,47130.0,Historical,Historical
+Heavy Truck Driver,Blue Collar,2021,48310.0,Historical,Historical
+Heavy Truck Driver,Blue Collar,2022,49920.0,Historical,Historical
+Heavy Truck Driver,Blue Collar,2023,54320.0,Historical,Historical
+Heavy Truck Driver,Blue Collar,2024,57440.0,Historical,Historical
+Heavy Truck Driver,Blue Collar,2024,57440.0,Optimistic,Projected
+Heavy Truck Driver,Blue Collar,2025,58847.0,Optimistic,Projected
+Heavy Truck Driver,Blue Collar,2026,60740.0,Optimistic,Projected
+Heavy Truck Driver,Blue Collar,2027,62633.0,Optimistic,Projected
+Heavy Truck Driver,Blue Collar,2028,64526.0,Optimistic,Projected
+Heavy Truck Driver,Blue Collar,2029,66419.0,Optimistic,Projected
+Heavy Truck Driver,Blue Collar,2030,68311.0,Optimistic,Projected
+Heavy Truck Driver,Blue Collar,2024,57440.0,Pessimistic,Projected
+Heavy Truck Driver,Blue Collar,2025,53181.0,Pessimistic,Projected
+Heavy Truck Driver,Blue Collar,2026,54891.0,Pessimistic,Projected
+Heavy Truck Driver,Blue Collar,2027,56602.0,Pessimistic,Projected
+Heavy Truck Driver,Blue Collar,2028,58312.0,Pessimistic,Projected
+Heavy Truck Driver,Blue Collar,2029,60023.0,Pessimistic,Projected
+Heavy Truck Driver,Blue Collar,2030,61734.0,Pessimistic,Projected
+Home Health Aide,Blue Collar,2024,34900.0,Baseline,Projected
+Home Health Aide,Blue Collar,2025,37315.0,Baseline,Projected
+Home Health Aide,Blue Collar,2026,39309.0,Baseline,Projected
+Home Health Aide,Blue Collar,2027,41303.0,Baseline,Projected
+Home Health Aide,Blue Collar,2028,43297.0,Baseline,Projected
+Home Health Aide,Blue Collar,2029,45290.0,Baseline,Projected
+Home Health Aide,Blue Collar,2030,47284.0,Baseline,Projected
+Home Health Aide,Blue Collar,2020,27080.0,Historical,Historical
+Home Health Aide,Blue Collar,2021,29430.0,Historical,Historical
+Home Health Aide,Blue Collar,2022,30180.0,Historical,Historical
+Home Health Aide,Blue Collar,2023,33530.0,Historical,Historical
+Home Health Aide,Blue Collar,2024,34900.0,Historical,Historical
+Home Health Aide,Blue Collar,2024,34900.0,Optimistic,Projected
+Home Health Aide,Blue Collar,2025,38815.0,Optimistic,Projected
+Home Health Aide,Blue Collar,2026,40889.0,Optimistic,Projected
+Home Health Aide,Blue Collar,2027,42963.0,Optimistic,Projected
+Home Health Aide,Blue Collar,2028,45037.0,Optimistic,Projected
+Home Health Aide,Blue Collar,2029,47111.0,Optimistic,Projected
+Home Health Aide,Blue Collar,2030,49185.0,Optimistic,Projected
+Home Health Aide,Blue Collar,2024,34900.0,Pessimistic,Projected
+Home Health Aide,Blue Collar,2025,34748.0,Pessimistic,Projected
+Home Health Aide,Blue Collar,2026,36604.0,Pessimistic,Projected
+Home Health Aide,Blue Collar,2027,38461.0,Pessimistic,Projected
+Home Health Aide,Blue Collar,2028,40317.0,Pessimistic,Projected
+Home Health Aide,Blue Collar,2029,42174.0,Pessimistic,Projected
+Home Health Aide,Blue Collar,2030,44030.0,Pessimistic,Projected
+Junior Data Analyst,White Collar,2024,112590.0,Baseline,Projected
+Junior Data Analyst,White Collar,2025,117306.0,Baseline,Projected
+Junior Data Analyst,White Collar,2026,121302.0,Baseline,Projected
+Junior Data Analyst,White Collar,2027,125298.0,Baseline,Projected
+Junior Data Analyst,White Collar,2028,129293.0,Baseline,Projected
+Junior Data Analyst,White Collar,2029,133289.0,Baseline,Projected
+Junior Data Analyst,White Collar,2030,137284.0,Baseline,Projected
+Junior Data Analyst,White Collar,2021,100910.0,Historical,Historical
+Junior Data Analyst,White Collar,2022,103500.0,Historical,Historical
+Junior Data Analyst,White Collar,2023,108020.0,Historical,Historical
+Junior Data Analyst,White Collar,2024,112590.0,Historical,Historical
+Junior Data Analyst,White Collar,2024,112590.0,Optimistic,Projected
+Junior Data Analyst,White Collar,2025,122022.0,Optimistic,Projected
+Junior Data Analyst,White Collar,2026,126178.0,Optimistic,Projected
+Junior Data Analyst,White Collar,2027,130334.0,Optimistic,Projected
+Junior Data Analyst,White Collar,2028,134490.0,Optimistic,Projected
+Junior Data Analyst,White Collar,2029,138647.0,Optimistic,Projected
+Junior Data Analyst,White Collar,2030,142803.0,Optimistic,Projected
+Junior Data Analyst,White Collar,2024,112590.0,Pessimistic,Projected
+Junior Data Analyst,White Collar,2025,109234.0,Pessimistic,Projected
+Junior Data Analyst,White Collar,2026,112955.0,Pessimistic,Projected
+Junior Data Analyst,White Collar,2027,116676.0,Pessimistic,Projected
+Junior Data Analyst,White Collar,2028,120396.0,Pessimistic,Projected
+Junior Data Analyst,White Collar,2029,124117.0,Pessimistic,Projected
+Junior Data Analyst,White Collar,2030,127837.0,Pessimistic,Projected
+Marketing Specialist,White Collar,2024,76950.0,Baseline,Projected
+Marketing Specialist,White Collar,2025,69094.0,Baseline,Projected
+Marketing Specialist,White Collar,2026,70556.0,Baseline,Projected
+Marketing Specialist,White Collar,2027,72018.0,Baseline,Projected
+Marketing Specialist,White Collar,2028,73480.0,Baseline,Projected
+Marketing Specialist,White Collar,2029,74942.0,Baseline,Projected
+Marketing Specialist,White Collar,2030,76404.0,Baseline,Projected
+Marketing Specialist,White Collar,2015,62150.0,Historical,Historical
+Marketing Specialist,White Collar,2018,63120.0,Historical,Historical
+Marketing Specialist,White Collar,2020,65810.0,Historical,Historical
+Marketing Specialist,White Collar,2021,63920.0,Historical,Historical
+Marketing Specialist,White Collar,2022,68230.0,Historical,Historical
+Marketing Specialist,White Collar,2023,74680.0,Historical,Historical
+Marketing Specialist,White Collar,2024,76950.0,Historical,Historical
+Marketing Specialist,White Collar,2024,76950.0,Optimistic,Projected
+Marketing Specialist,White Collar,2025,73577.0,Optimistic,Projected
+Marketing Specialist,White Collar,2026,75134.0,Optimistic,Projected
+Marketing Specialist,White Collar,2027,76691.0,Optimistic,Projected
+Marketing Specialist,White Collar,2028,78248.0,Optimistic,Projected
+Marketing Specialist,White Collar,2029,79805.0,Optimistic,Projected
+Marketing Specialist,White Collar,2030,81362.0,Optimistic,Projected
+Marketing Specialist,White Collar,2024,76950.0,Pessimistic,Projected
+Marketing Specialist,White Collar,2025,62560.0,Pessimistic,Projected
+Marketing Specialist,White Collar,2026,63884.0,Pessimistic,Projected
+Marketing Specialist,White Collar,2027,65208.0,Pessimistic,Projected
+Marketing Specialist,White Collar,2028,66531.0,Pessimistic,Projected
+Marketing Specialist,White Collar,2029,67855.0,Pessimistic,Projected
+Marketing Specialist,White Collar,2030,69179.0,Pessimistic,Projected
+Medical Coder,White Collar,2024,50250.0,Baseline,Projected
+Medical Coder,White Collar,2025,47205.0,Baseline,Projected
+Medical Coder,White Collar,2026,48343.0,Baseline,Projected
+Medical Coder,White Collar,2027,49481.0,Baseline,Projected
+Medical Coder,White Collar,2028,50619.0,Baseline,Projected
+Medical Coder,White Collar,2029,51757.0,Baseline,Projected
+Medical Coder,White Collar,2030,52895.0,Baseline,Projected
+Medical Coder,White Collar,2021,46660.0,Historical,Historical
+Medical Coder,White Collar,2022,47180.0,Historical,Historical
+Medical Coder,White Collar,2023,48780.0,Historical,Historical
+Medical Coder,White Collar,2024,50250.0,Historical,Historical
+Medical Coder,White Collar,2024,50250.0,Optimistic,Projected
+Medical Coder,White Collar,2025,50268.0,Optimistic,Projected
+Medical Coder,White Collar,2026,51480.0,Optimistic,Projected
+Medical Coder,White Collar,2027,52692.0,Optimistic,Projected
+Medical Coder,White Collar,2028,53904.0,Optimistic,Projected
+Medical Coder,White Collar,2029,55116.0,Optimistic,Projected
+Medical Coder,White Collar,2030,56328.0,Optimistic,Projected
+Medical Coder,White Collar,2024,50250.0,Pessimistic,Projected
+Medical Coder,White Collar,2025,42741.0,Pessimistic,Projected
+Medical Coder,White Collar,2026,43772.0,Pessimistic,Projected
+Medical Coder,White Collar,2027,44802.0,Pessimistic,Projected
+Medical Coder,White Collar,2028,45832.0,Pessimistic,Projected
+Medical Coder,White Collar,2029,46863.0,Pessimistic,Projected
+Medical Coder,White Collar,2030,47893.0,Pessimistic,Projected
+Operations Manager,White Collar,2024,102950.0,Baseline,Projected
+Operations Manager,White Collar,2025,101813.0,Baseline,Projected
+Operations Manager,White Collar,2026,102128.0,Baseline,Projected
+Operations Manager,White Collar,2027,102443.0,Baseline,Projected
+Operations Manager,White Collar,2028,102758.0,Baseline,Projected
+Operations Manager,White Collar,2029,103073.0,Baseline,Projected
+Operations Manager,White Collar,2030,103388.0,Baseline,Projected
+Operations Manager,White Collar,2015,97730.0,Historical,Historical
+Operations Manager,White Collar,2018,100930.0,Historical,Historical
+Operations Manager,White Collar,2020,103650.0,Historical,Historical
+Operations Manager,White Collar,2021,97970.0,Historical,Historical
+Operations Manager,White Collar,2022,98100.0,Historical,Historical
+Operations Manager,White Collar,2023,101280.0,Historical,Historical
+Operations Manager,White Collar,2024,102950.0,Historical,Historical
+Operations Manager,White Collar,2024,102950.0,Optimistic,Projected
+Operations Manager,White Collar,2025,104888.0,Optimistic,Projected
+Operations Manager,White Collar,2026,105212.0,Optimistic,Projected
+Operations Manager,White Collar,2027,105537.0,Optimistic,Projected
+Operations Manager,White Collar,2028,105861.0,Optimistic,Projected
+Operations Manager,White Collar,2029,106186.0,Optimistic,Projected
+Operations Manager,White Collar,2030,106510.0,Optimistic,Projected
+Operations Manager,White Collar,2024,102950.0,Pessimistic,Projected
+Operations Manager,White Collar,2025,94788.0,Pessimistic,Projected
+Operations Manager,White Collar,2026,95081.0,Pessimistic,Projected
+Operations Manager,White Collar,2027,95374.0,Pessimistic,Projected
+Operations Manager,White Collar,2028,95668.0,Pessimistic,Projected
+Operations Manager,White Collar,2029,95961.0,Pessimistic,Projected
+Operations Manager,White Collar,2030,96254.0,Pessimistic,Projected
+Paralegal,White Collar,2024,61010.0,Baseline,Projected
+Paralegal,White Collar,2025,62733.0,Baseline,Projected
+Paralegal,White Collar,2026,64266.0,Baseline,Projected
+Paralegal,White Collar,2027,65799.0,Baseline,Projected
+Paralegal,White Collar,2028,67332.0,Baseline,Projected
+Paralegal,White Collar,2029,68865.0,Baseline,Projected
+Paralegal,White Collar,2030,70398.0,Baseline,Projected
+Paralegal,White Collar,2015,48810.0,Historical,Historical
+Paralegal,White Collar,2018,50940.0,Historical,Historical
+Paralegal,White Collar,2020,52920.0,Historical,Historical
+Paralegal,White Collar,2021,56230.0,Historical,Historical
+Paralegal,White Collar,2022,59200.0,Historical,Historical
+Paralegal,White Collar,2023,60970.0,Historical,Historical
+Paralegal,White Collar,2024,61010.0,Historical,Historical
+Paralegal,White Collar,2024,61010.0,Optimistic,Projected
+Paralegal,White Collar,2025,64628.0,Optimistic,Projected
+Paralegal,White Collar,2026,66207.0,Optimistic,Projected
+Paralegal,White Collar,2027,67786.0,Optimistic,Projected
+Paralegal,White Collar,2028,69366.0,Optimistic,Projected
+Paralegal,White Collar,2029,70945.0,Optimistic,Projected
+Paralegal,White Collar,2030,72524.0,Optimistic,Projected
+Paralegal,White Collar,2024,61010.0,Pessimistic,Projected
+Paralegal,White Collar,2025,58405.0,Pessimistic,Projected
+Paralegal,White Collar,2026,59832.0,Pessimistic,Projected
+Paralegal,White Collar,2027,61259.0,Pessimistic,Projected
+Paralegal,White Collar,2028,62686.0,Pessimistic,Projected
+Paralegal,White Collar,2029,64114.0,Pessimistic,Projected
+Paralegal,White Collar,2030,65541.0,Pessimistic,Projected
+Plumber,Blue Collar,2024,62970.0,Baseline,Projected
+Plumber,Blue Collar,2025,64398.0,Baseline,Projected
+Plumber,Blue Collar,2026,65818.0,Baseline,Projected
+Plumber,Blue Collar,2027,67238.0,Baseline,Projected
+Plumber,Blue Collar,2028,68658.0,Baseline,Projected
+Plumber,Blue Collar,2029,70078.0,Baseline,Projected
+Plumber,Blue Collar,2030,71498.0,Baseline,Projected
+Plumber,Blue Collar,2015,50620.0,Historical,Historical
+Plumber,Blue Collar,2018,53910.0,Historical,Historical
+Plumber,Blue Collar,2020,56330.0,Historical,Historical
+Plumber,Blue Collar,2021,59880.0,Historical,Historical
+Plumber,Blue Collar,2022,60090.0,Historical,Historical
+Plumber,Blue Collar,2023,61550.0,Historical,Historical
+Plumber,Blue Collar,2024,62970.0,Historical,Historical
+Plumber,Blue Collar,2024,62970.0,Optimistic,Projected
+Plumber,Blue Collar,2025,66343.0,Optimistic,Projected
+Plumber,Blue Collar,2026,67806.0,Optimistic,Projected
+Plumber,Blue Collar,2027,69269.0,Optimistic,Projected
+Plumber,Blue Collar,2028,70731.0,Optimistic,Projected
+Plumber,Blue Collar,2029,72194.0,Optimistic,Projected
+Plumber,Blue Collar,2030,73657.0,Optimistic,Projected
+Plumber,Blue Collar,2024,62970.0,Pessimistic,Projected
+Plumber,Blue Collar,2025,59955.0,Pessimistic,Projected
+Plumber,Blue Collar,2026,61277.0,Pessimistic,Projected
+Plumber,Blue Collar,2027,62599.0,Pessimistic,Projected
+Plumber,Blue Collar,2028,63920.0,Pessimistic,Projected
+Plumber,Blue Collar,2029,65242.0,Pessimistic,Projected
+Plumber,Blue Collar,2030,66564.0,Pessimistic,Projected
+Project Manager,White Collar,2024,136550.0,Baseline,Projected
+Project Manager,White Collar,2025,139969.0,Baseline,Projected
+Project Manager,White Collar,2026,143825.0,Baseline,Projected
+Project Manager,White Collar,2027,147681.0,Baseline,Projected
+Project Manager,White Collar,2028,151536.0,Baseline,Projected
+Project Manager,White Collar,2029,155392.0,Baseline,Projected
+Project Manager,White Collar,2030,159248.0,Baseline,Projected
+Project Manager,White Collar,2015,104850.0,Historical,Historical
+Project Manager,White Collar,2018,107480.0,Historical,Historical
+Project Manager,White Collar,2021,124650.0,Historical,Historical
+Project Manager,White Collar,2022,128620.0,Historical,Historical
+Project Manager,White Collar,2023,133560.0,Historical,Historical
+Project Manager,White Collar,2024,136550.0,Historical,Historical
+Project Manager,White Collar,2024,136550.0,Optimistic,Projected
+Project Manager,White Collar,2025,144196.0,Optimistic,Projected
+Project Manager,White Collar,2026,148168.0,Optimistic,Projected
+Project Manager,White Collar,2027,152141.0,Optimistic,Projected
+Project Manager,White Collar,2028,156113.0,Optimistic,Projected
+Project Manager,White Collar,2029,160085.0,Optimistic,Projected
+Project Manager,White Collar,2030,164057.0,Optimistic,Projected
+Project Manager,White Collar,2024,136550.0,Pessimistic,Projected
+Project Manager,White Collar,2025,130311.0,Pessimistic,Projected
+Project Manager,White Collar,2026,133901.0,Pessimistic,Projected
+Project Manager,White Collar,2027,137491.0,Pessimistic,Projected
+Project Manager,White Collar,2028,141080.0,Pessimistic,Projected
+Project Manager,White Collar,2029,144670.0,Pessimistic,Projected
+Project Manager,White Collar,2030,148260.0,Pessimistic,Projected
+Registered Nurse,Blue Collar,2024,93600.0,Baseline,Projected
+Registered Nurse,Blue Collar,2025,91261.0,Baseline,Projected
+Registered Nurse,Blue Collar,2026,93942.0,Baseline,Projected
+Registered Nurse,Blue Collar,2027,96623.0,Baseline,Projected
+Registered Nurse,Blue Collar,2028,99304.0,Baseline,Projected
+Registered Nurse,Blue Collar,2029,101984.0,Baseline,Projected
+Registered Nurse,Blue Collar,2030,104665.0,Baseline,Projected
+Registered Nurse,Blue Collar,2015,67490.0,Historical,Historical
+Registered Nurse,Blue Collar,2018,71730.0,Historical,Historical
+Registered Nurse,Blue Collar,2020,75330.0,Historical,Historical
+Registered Nurse,Blue Collar,2021,77600.0,Historical,Historical
+Registered Nurse,Blue Collar,2022,81220.0,Historical,Historical
+Registered Nurse,Blue Collar,2023,86070.0,Historical,Historical
+Registered Nurse,Blue Collar,2024,93600.0,Historical,Historical
+Registered Nurse,Blue Collar,2024,93600.0,Optimistic,Projected
+Registered Nurse,Blue Collar,2025,94017.0,Optimistic,Projected
+Registered Nurse,Blue Collar,2026,96779.0,Optimistic,Projected
+Registered Nurse,Blue Collar,2027,99541.0,Optimistic,Projected
+Registered Nurse,Blue Collar,2028,102302.0,Optimistic,Projected
+Registered Nurse,Blue Collar,2029,105064.0,Optimistic,Projected
+Registered Nurse,Blue Collar,2030,107826.0,Optimistic,Projected
+Registered Nurse,Blue Collar,2024,93600.0,Pessimistic,Projected
+Registered Nurse,Blue Collar,2025,84964.0,Pessimistic,Projected
+Registered Nurse,Blue Collar,2026,87460.0,Pessimistic,Projected
+Registered Nurse,Blue Collar,2027,89956.0,Pessimistic,Projected
+Registered Nurse,Blue Collar,2028,92452.0,Pessimistic,Projected
+Registered Nurse,Blue Collar,2029,94947.0,Pessimistic,Projected
+Registered Nurse,Blue Collar,2030,97443.0,Pessimistic,Projected
+Retail Salesperson,Blue Collar,2024,34580.0,Baseline,Projected
+Retail Salesperson,Blue Collar,2025,34483.0,Baseline,Projected
+Retail Salesperson,Blue Collar,2026,35932.0,Baseline,Projected
+Retail Salesperson,Blue Collar,2027,37381.0,Baseline,Projected
+Retail Salesperson,Blue Collar,2028,38830.0,Baseline,Projected
+Retail Salesperson,Blue Collar,2029,40279.0,Baseline,Projected
+Retail Salesperson,Blue Collar,2030,41728.0,Baseline,Projected
+Retail Salesperson,Blue Collar,2015,21780.0,Historical,Historical
+Retail Salesperson,Blue Collar,2018,24200.0,Historical,Historical
+Retail Salesperson,Blue Collar,2020,27080.0,Historical,Historical
+Retail Salesperson,Blue Collar,2021,29120.0,Historical,Historical
+Retail Salesperson,Blue Collar,2022,30600.0,Historical,Historical
+Retail Salesperson,Blue Collar,2023,33680.0,Historical,Historical
+Retail Salesperson,Blue Collar,2024,34580.0,Historical,Historical
+Retail Salesperson,Blue Collar,2024,34580.0,Optimistic,Projected
+Retail Salesperson,Blue Collar,2025,35898.0,Optimistic,Projected
+Retail Salesperson,Blue Collar,2026,37406.0,Optimistic,Projected
+Retail Salesperson,Blue Collar,2027,38915.0,Optimistic,Projected
+Retail Salesperson,Blue Collar,2028,40423.0,Optimistic,Projected
+Retail Salesperson,Blue Collar,2029,41932.0,Optimistic,Projected
+Retail Salesperson,Blue Collar,2030,43440.0,Optimistic,Projected
+Retail Salesperson,Blue Collar,2024,34580.0,Pessimistic,Projected
+Retail Salesperson,Blue Collar,2025,31746.0,Pessimistic,Projected
+Retail Salesperson,Blue Collar,2026,33080.0,Pessimistic,Projected
+Retail Salesperson,Blue Collar,2027,34414.0,Pessimistic,Projected
+Retail Salesperson,Blue Collar,2028,35748.0,Pessimistic,Projected
+Retail Salesperson,Blue Collar,2029,37082.0,Pessimistic,Projected
+Retail Salesperson,Blue Collar,2030,38416.0,Pessimistic,Projected
+SFE Analyst,White Collar,2024,76950.0,Baseline,Projected
+SFE Analyst,White Collar,2025,75102.0,Baseline,Projected
+SFE Analyst,White Collar,2026,76691.0,Baseline,Projected
+SFE Analyst,White Collar,2027,78280.0,Baseline,Projected
+SFE Analyst,White Collar,2028,79870.0,Baseline,Projected
+SFE Analyst,White Collar,2029,81459.0,Baseline,Projected
+SFE Analyst,White Collar,2030,83048.0,Baseline,Projected
+SFE Analyst,White Collar,2015,62150.0,Historical,Historical
+SFE Analyst,White Collar,2018,63120.0,Historical,Historical
+SFE Analyst,White Collar,2020,65810.0,Historical,Historical
+SFE Analyst,White Collar,2021,63920.0,Historical,Historical
+SFE Analyst,White Collar,2022,68230.0,Historical,Historical
+SFE Analyst,White Collar,2023,74680.0,Historical,Historical
+SFE Analyst,White Collar,2024,76950.0,Historical,Historical
+SFE Analyst,White Collar,2024,76950.0,Optimistic,Projected
+SFE Analyst,White Collar,2025,77370.0,Optimistic,Projected
+SFE Analyst,White Collar,2026,79007.0,Optimistic,Projected
+SFE Analyst,White Collar,2027,80644.0,Optimistic,Projected
+SFE Analyst,White Collar,2028,82282.0,Optimistic,Projected
+SFE Analyst,White Collar,2029,83919.0,Optimistic,Projected
+SFE Analyst,White Collar,2030,85556.0,Optimistic,Projected
+SFE Analyst,White Collar,2024,76950.0,Pessimistic,Projected
+SFE Analyst,White Collar,2025,69920.0,Pessimistic,Projected
+SFE Analyst,White Collar,2026,71399.0,Pessimistic,Projected
+SFE Analyst,White Collar,2027,72879.0,Pessimistic,Projected
+SFE Analyst,White Collar,2028,74359.0,Pessimistic,Projected
+SFE Analyst,White Collar,2029,75838.0,Pessimistic,Projected
+SFE Analyst,White Collar,2030,77318.0,Pessimistic,Projected
+Sales Representative,White Collar,2024,66260.0,Baseline,Projected
+Sales Representative,White Collar,2025,64814.0,Baseline,Projected
+Sales Representative,White Collar,2026,66622.0,Baseline,Projected
+Sales Representative,White Collar,2027,68429.0,Baseline,Projected
+Sales Representative,White Collar,2028,70237.0,Baseline,Projected
+Sales Representative,White Collar,2029,72045.0,Baseline,Projected
+Sales Representative,White Collar,2030,73853.0,Baseline,Projected
+Sales Representative,White Collar,2020,58770.0,Historical,Historical
+Sales Representative,White Collar,2021,60550.0,Historical,Historical
+Sales Representative,White Collar,2022,62400.0,Historical,Historical
+Sales Representative,White Collar,2023,64600.0,Historical,Historical
+Sales Representative,White Collar,2024,66260.0,Historical,Historical
+Sales Representative,White Collar,2024,66260.0,Optimistic,Projected
+Sales Representative,White Collar,2025,68218.0,Optimistic,Projected
+Sales Representative,White Collar,2026,70121.0,Optimistic,Projected
+Sales Representative,White Collar,2027,72024.0,Optimistic,Projected
+Sales Representative,White Collar,2028,73927.0,Optimistic,Projected
+Sales Representative,White Collar,2029,75829.0,Optimistic,Projected
+Sales Representative,White Collar,2030,77732.0,Optimistic,Projected
+Sales Representative,White Collar,2024,66260.0,Pessimistic,Projected
+Sales Representative,White Collar,2025,60174.0,Pessimistic,Projected
+Sales Representative,White Collar,2026,61853.0,Pessimistic,Projected
+Sales Representative,White Collar,2027,63531.0,Pessimistic,Projected
+Sales Representative,White Collar,2028,65210.0,Pessimistic,Projected
+Sales Representative,White Collar,2029,66888.0,Pessimistic,Projected
+Sales Representative,White Collar,2030,68567.0,Pessimistic,Projected
+Security Guard,Blue Collar,2024,38370.0,Baseline,Projected
+Security Guard,Blue Collar,2025,39291.0,Baseline,Projected
+Security Guard,Blue Collar,2026,40828.0,Baseline,Projected
+Security Guard,Blue Collar,2027,42366.0,Baseline,Projected
+Security Guard,Blue Collar,2028,43904.0,Baseline,Projected
+Security Guard,Blue Collar,2029,45441.0,Baseline,Projected
+Security Guard,Blue Collar,2030,46979.0,Baseline,Projected
+Security Guard,Blue Collar,2015,24630.0,Historical,Historical
+Security Guard,Blue Collar,2018,28490.0,Historical,Historical
+Security Guard,Blue Collar,2020,31050.0,Historical,Historical
+Security Guard,Blue Collar,2021,31470.0,Historical,Historical
+Security Guard,Blue Collar,2022,34750.0,Historical,Historical
+Security Guard,Blue Collar,2023,37070.0,Historical,Historical
+Security Guard,Blue Collar,2024,38370.0,Historical,Historical
+Security Guard,Blue Collar,2024,38370.0,Optimistic,Projected
+Security Guard,Blue Collar,2025,40477.0,Optimistic,Projected
+Security Guard,Blue Collar,2026,42061.0,Optimistic,Projected
+Security Guard,Blue Collar,2027,43646.0,Optimistic,Projected
+Security Guard,Blue Collar,2028,45230.0,Optimistic,Projected
+Security Guard,Blue Collar,2029,46814.0,Optimistic,Projected
+Security Guard,Blue Collar,2030,48398.0,Optimistic,Projected
+Security Guard,Blue Collar,2024,38370.0,Pessimistic,Projected
+Security Guard,Blue Collar,2025,36580.0,Pessimistic,Projected
+Security Guard,Blue Collar,2026,38011.0,Pessimistic,Projected
+Security Guard,Blue Collar,2027,39443.0,Pessimistic,Projected
+Security Guard,Blue Collar,2028,40874.0,Pessimistic,Projected
+Security Guard,Blue Collar,2029,42306.0,Pessimistic,Projected
+Security Guard,Blue Collar,2030,43738.0,Pessimistic,Projected
+Social Worker,White Collar,2024,58570.0,Baseline,Projected
+Social Worker,White Collar,2025,57283.0,Baseline,Projected
+Social Worker,White Collar,2026,58891.0,Baseline,Projected
+Social Worker,White Collar,2027,60499.0,Baseline,Projected
+Social Worker,White Collar,2028,62107.0,Baseline,Projected
+Social Worker,White Collar,2029,63715.0,Baseline,Projected
+Social Worker,White Collar,2030,65323.0,Baseline,Projected
+Social Worker,White Collar,2015,42350.0,Historical,Historical
+Social Worker,White Collar,2018,46270.0,Historical,Historical
+Social Worker,White Collar,2020,48430.0,Historical,Historical
+Social Worker,White Collar,2021,49150.0,Historical,Historical
+Social Worker,White Collar,2022,50820.0,Historical,Historical
+Social Worker,White Collar,2023,53940.0,Historical,Historical
+Social Worker,White Collar,2024,58570.0,Historical,Historical
+Social Worker,White Collar,2024,58570.0,Optimistic,Projected
+Social Worker,White Collar,2025,59013.0,Optimistic,Projected
+Social Worker,White Collar,2026,60670.0,Optimistic,Projected
+Social Worker,White Collar,2027,62326.0,Optimistic,Projected
+Social Worker,White Collar,2028,63983.0,Optimistic,Projected
+Social Worker,White Collar,2029,65639.0,Optimistic,Projected
+Social Worker,White Collar,2030,67296.0,Optimistic,Projected
+Social Worker,White Collar,2024,58570.0,Pessimistic,Projected
+Social Worker,White Collar,2025,53331.0,Pessimistic,Projected
+Social Worker,White Collar,2026,54828.0,Pessimistic,Projected
+Social Worker,White Collar,2027,56325.0,Pessimistic,Projected
+Social Worker,White Collar,2028,57822.0,Pessimistic,Projected
+Social Worker,White Collar,2029,59319.0,Pessimistic,Projected
+Social Worker,White Collar,2030,60816.0,Pessimistic,Projected
+Software Developer,White Collar,2024,133080.0,Baseline,Projected
+Software Developer,White Collar,2025,140238.0,Baseline,Projected
+Software Developer,White Collar,2026,144487.0,Baseline,Projected
+Software Developer,White Collar,2027,148735.0,Baseline,Projected
+Software Developer,White Collar,2028,152983.0,Baseline,Projected
+Software Developer,White Collar,2029,157231.0,Baseline,Projected
+Software Developer,White Collar,2030,161479.0,Baseline,Projected
+Software Developer,White Collar,2021,120730.0,Historical,Historical
+Software Developer,White Collar,2022,127260.0,Historical,Historical
+Software Developer,White Collar,2023,132270.0,Historical,Historical
+Software Developer,White Collar,2024,133080.0,Historical,Historical
+Software Developer,White Collar,2024,133080.0,Optimistic,Projected
+Software Developer,White Collar,2025,145876.0,Optimistic,Projected
+Software Developer,White Collar,2026,150295.0,Optimistic,Projected
+Software Developer,White Collar,2027,154713.0,Optimistic,Projected
+Software Developer,White Collar,2028,159132.0,Optimistic,Projected
+Software Developer,White Collar,2029,163551.0,Optimistic,Projected
+Software Developer,White Collar,2030,167970.0,Optimistic,Projected
+Software Developer,White Collar,2024,133080.0,Pessimistic,Projected
+Software Developer,White Collar,2025,130588.0,Pessimistic,Projected
+Software Developer,White Collar,2026,134544.0,Pessimistic,Projected
+Software Developer,White Collar,2027,138500.0,Pessimistic,Projected
+Software Developer,White Collar,2028,142456.0,Pessimistic,Projected
+Software Developer,White Collar,2029,146411.0,Pessimistic,Projected
+Software Developer,White Collar,2030,150367.0,Pessimistic,Projected
+Warehouse Worker,Blue Collar,2024,37090.0,Baseline,Projected
+Warehouse Worker,Blue Collar,2025,40024.0,Baseline,Projected
+Warehouse Worker,Blue Collar,2026,42232.0,Baseline,Projected
+Warehouse Worker,Blue Collar,2027,44440.0,Baseline,Projected
+Warehouse Worker,Blue Collar,2028,46648.0,Baseline,Projected
+Warehouse Worker,Blue Collar,2029,48856.0,Baseline,Projected
+Warehouse Worker,Blue Collar,2030,51064.0,Baseline,Projected
+Warehouse Worker,Blue Collar,2020,29190.0,Historical,Historical
+Warehouse Worker,Blue Collar,2021,30110.0,Historical,Historical
+Warehouse Worker,Blue Collar,2022,34220.0,Historical,Historical
+Warehouse Worker,Blue Collar,2023,36390.0,Historical,Historical
+Warehouse Worker,Blue Collar,2024,37090.0,Historical,Historical
+Warehouse Worker,Blue Collar,2024,37090.0,Optimistic,Projected
+Warehouse Worker,Blue Collar,2025,41233.0,Optimistic,Projected
+Warehouse Worker,Blue Collar,2026,43507.0,Optimistic,Projected
+Warehouse Worker,Blue Collar,2027,45782.0,Optimistic,Projected
+Warehouse Worker,Blue Collar,2028,48057.0,Optimistic,Projected
+Warehouse Worker,Blue Collar,2029,50331.0,Optimistic,Projected
+Warehouse Worker,Blue Collar,2030,52606.0,Optimistic,Projected
+Warehouse Worker,Blue Collar,2024,37090.0,Pessimistic,Projected
+Warehouse Worker,Blue Collar,2025,37262.0,Pessimistic,Projected
+Warehouse Worker,Blue Collar,2026,39318.0,Pessimistic,Projected
+Warehouse Worker,Blue Collar,2027,41374.0,Pessimistic,Projected
+Warehouse Worker,Blue Collar,2028,43429.0,Pessimistic,Projected
+Warehouse Worker,Blue Collar,2029,45485.0,Pessimistic,Projected
+Warehouse Worker,Blue Collar,2030,47541.0,Pessimistic,Projected

@@ -1,0 +1,192 @@
+occupation_name,soc_code,year,median_annual_wage
+HR Specialist,13-1071.00,2015,58350
+Marketing Specialist,13-1161.00,2015,62150
+SFE Analyst,13-1161.00,2015,62150
+Bookkeeping Clerk,43-3031.00,2015,37250
+Accountant,13-2011.00,2015,67190
+Operations Manager,11-1021.00,2015,97730
+Financial Analyst,13-2051.00,2015,80310
+Paralegal,23-2011.00,2015,48810
+Social Worker,21-1021.00,2015,42350
+Graphic Designer,27-1024.00,2015,46900
+Project Manager,11-9199.01,2015,104850
+Registered Nurse,29-1141.00,2015,67490
+Retail Salesperson,41-2031.00,2015,21780
+Customer Service Representative,43-4051.00,2015,31720
+Heavy Truck Driver,53-3032.00,2015,40260
+Construction Laborer,47-2061.00,2015,31910
+Elementary School Teacher,25-2021.00,2015,54890
+Administrative Assistant,43-6014.00,2015,33910
+Electrician,47-2111.00,2015,51880
+Security Guard,33-9032.00,2015,24630
+Childcare Worker,39-9011.00,2015,20320
+Plumber,47-2152.00,2015,50620
+Auto Mechanic,49-3023.00,2015,37850
+HR Specialist,13-1071.00,2018,60880
+Marketing Specialist,13-1161.00,2018,63120
+SFE Analyst,13-1161.00,2018,63120
+Bookkeeping Clerk,43-3031.00,2018,40240
+Accountant,13-2011.00,2018,70500
+Operations Manager,11-1021.00,2018,100930
+Financial Analyst,13-2051.00,2018,85660
+Paralegal,23-2011.00,2018,50940
+Social Worker,21-1021.00,2018,46270
+Graphic Designer,27-1024.00,2018,50370
+Project Manager,11-9199.01,2018,107480
+Registered Nurse,29-1141.00,2018,71730
+Retail Salesperson,41-2031.00,2018,24200
+Customer Service Representative,43-4051.00,2018,33750
+Heavy Truck Driver,53-3032.00,2018,43680
+Construction Laborer,47-2061.00,2018,35800
+Elementary School Teacher,25-2021.00,2018,58230
+Administrative Assistant,43-6014.00,2018,36630
+Electrician,47-2111.00,2018,55190
+Security Guard,33-9032.00,2018,28490
+Childcare Worker,39-9011.00,2018,23240
+Plumber,47-2152.00,2018,53910
+Auto Mechanic,49-3023.00,2018,40710
+HR Specialist,13-1071.00,2020,63490
+Marketing Specialist,13-1161.00,2020,65810
+Sales Representative,41-3091.00,2020,58770
+SFE Analyst,13-1161.00,2020,65810
+Bookkeeping Clerk,43-3031.00,2020,42410
+Accountant,13-2011.00,2020,73560
+Operations Manager,11-1021.00,2020,103650
+Paralegal,23-2011.00,2020,52920
+Social Worker,21-1021.00,2020,48430
+Graphic Designer,27-1024.00,2020,53380
+Registered Nurse,29-1141.00,2020,75330
+Retail Salesperson,41-2031.00,2020,27080
+Customer Service Representative,43-4051.00,2020,35830
+Heavy Truck Driver,53-3032.00,2020,47130
+Construction Laborer,47-2061.00,2020,37890
+Elementary School Teacher,25-2021.00,2020,60940
+Administrative Assistant,43-6014.00,2020,38850
+Home Health Aide,31-1120.00,2020,27080
+Electrician,47-2111.00,2020,56900
+Food Service Worker,35-3023.00,2020,23860
+Security Guard,33-9032.00,2020,31050
+Warehouse Worker,53-7065.00,2020,29190
+Childcare Worker,39-9011.00,2020,25460
+Plumber,47-2152.00,2020,56330
+Auto Mechanic,49-3023.00,2020,44050
+HR Specialist,13-1071.00,2021,62290
+Junior Data Analyst,15-2051.01,2021,100910
+Marketing Specialist,13-1161.00,2021,63920
+Sales Representative,41-3091.00,2021,60550
+SFE Analyst,13-1161.00,2021,63920
+Bookkeeping Clerk,43-3031.00,2021,45560
+Accountant,13-2011.00,2021,77250
+Operations Manager,11-1021.00,2021,97970
+Software Developer,15-1252.00,2021,120730
+Financial Analyst,13-2051.00,2021,91580
+Paralegal,23-2011.00,2021,56230
+Medical Coder,29-2072.00,2021,46660
+Social Worker,21-1021.00,2021,49150
+Graphic Designer,27-1024.00,2021,50710
+Project Manager,11-9199.01,2021,124650
+Registered Nurse,29-1141.00,2021,77600
+Retail Salesperson,41-2031.00,2021,29120
+Customer Service Representative,43-4051.00,2021,36920
+Heavy Truck Driver,53-3032.00,2021,48310
+Construction Laborer,47-2061.00,2021,37770
+Elementary School Teacher,25-2021.00,2021,61400
+Administrative Assistant,43-6014.00,2021,37880
+Home Health Aide,31-1120.00,2021,29430
+Electrician,47-2111.00,2021,60040
+Food Service Worker,35-3023.00,2021,25100
+Security Guard,33-9032.00,2021,31470
+Warehouse Worker,53-7065.00,2021,30110
+Childcare Worker,39-9011.00,2021,27490
+Plumber,47-2152.00,2021,59880
+Auto Mechanic,49-3023.00,2021,46880
+HR Specialist,13-1071.00,2022,64240
+Junior Data Analyst,15-2051.01,2022,103500
+Marketing Specialist,13-1161.00,2022,68230
+Sales Representative,41-3091.00,2022,62400
+SFE Analyst,13-1161.00,2022,68230
+Bookkeeping Clerk,43-3031.00,2022,45860
+Accountant,13-2011.00,2022,78000
+Operations Manager,11-1021.00,2022,98100
+Software Developer,15-1252.00,2022,127260
+Financial Analyst,13-2051.00,2022,95080
+Paralegal,23-2011.00,2022,59200
+Medical Coder,29-2072.00,2022,47180
+Social Worker,21-1021.00,2022,50820
+Graphic Designer,27-1024.00,2022,57990
+Project Manager,11-9199.01,2022,128620
+Registered Nurse,29-1141.00,2022,81220
+Retail Salesperson,41-2031.00,2022,30600
+Customer Service Representative,43-4051.00,2022,37780
+Heavy Truck Driver,53-3032.00,2022,49920
+Construction Laborer,47-2061.00,2022,40750
+Elementary School Teacher,25-2021.00,2022,61690
+Administrative Assistant,43-6014.00,2022,41000
+Home Health Aide,31-1120.00,2022,30180
+Electrician,47-2111.00,2022,60240
+Food Service Worker,35-3023.00,2022,27930
+Security Guard,33-9032.00,2022,34750
+Warehouse Worker,53-7065.00,2022,34220
+Childcare Worker,39-9011.00,2022,28520
+Plumber,47-2152.00,2022,60090
+Auto Mechanic,49-3023.00,2022,46970
+HR Specialist,13-1071.00,2023,67650
+Junior Data Analyst,15-2051.01,2023,108020
+Marketing Specialist,13-1161.00,2023,74680
+Sales Representative,41-3091.00,2023,64600
+SFE Analyst,13-1161.00,2023,74680
+Bookkeeping Clerk,43-3031.00,2023,47440
+Accountant,13-2011.00,2023,79880
+Operations Manager,11-1021.00,2023,101280
+Software Developer,15-1252.00,2023,132270
+Financial Analyst,13-2051.00,2023,99010
+Paralegal,23-2011.00,2023,60970
+Medical Coder,29-2072.00,2023,48780
+Social Worker,21-1021.00,2023,53940
+Graphic Designer,27-1024.00,2023,58910
+Project Manager,11-9199.01,2023,133560
+Registered Nurse,29-1141.00,2023,86070
+Retail Salesperson,41-2031.00,2023,33680
+Customer Service Representative,43-4051.00,2023,39680
+Heavy Truck Driver,53-3032.00,2023,54320
+Construction Laborer,47-2061.00,2023,45300
+Elementary School Teacher,25-2021.00,2023,63680
+Administrative Assistant,43-6014.00,2023,44280
+Home Health Aide,31-1120.00,2023,33530
+Electrician,47-2111.00,2023,61590
+Food Service Worker,35-3023.00,2023,29540
+Security Guard,33-9032.00,2023,37070
+Warehouse Worker,53-7065.00,2023,36390
+Childcare Worker,39-9011.00,2023,30370
+Plumber,47-2152.00,2023,61550
+Auto Mechanic,49-3023.00,2023,47770
+HR Specialist,13-1071.00,2024,72910
+Junior Data Analyst,15-2051.01,2024,112590
+Marketing Specialist,13-1161.00,2024,76950
+Sales Representative,41-3091.00,2024,66260
+SFE Analyst,13-1161.00,2024,76950
+Bookkeeping Clerk,43-3031.00,2024,49210
+Accountant,13-2011.00,2024,81680
+Operations Manager,11-1021.00,2024,102950
+Software Developer,15-1252.00,2024,133080
+Financial Analyst,13-2051.00,2024,101350
+Paralegal,23-2011.00,2024,61010
+Medical Coder,29-2072.00,2024,50250
+Social Worker,21-1021.00,2024,58570
+Graphic Designer,27-1024.00,2024,61300
+Project Manager,11-9199.01,2024,136550
+Registered Nurse,29-1141.00,2024,93600
+Retail Salesperson,41-2031.00,2024,34580
+Customer Service Representative,43-4051.00,2024,42830
+Heavy Truck Driver,53-3032.00,2024,57440
+Construction Laborer,47-2061.00,2024,46730
+Elementary School Teacher,25-2021.00,2024,62340
+Administrative Assistant,43-6014.00,2024,46290
+Home Health Aide,31-1120.00,2024,34900
+Electrician,47-2111.00,2024,62350
+Food Service Worker,35-3023.00,2024,30480
+Security Guard,33-9032.00,2024,38370
+Warehouse Worker,53-7065.00,2024,37090
+Childcare Worker,39-9011.00,2024,32050
+Plumber,47-2152.00,2024,62970
+Auto Mechanic,49-3023.00,2024,49670

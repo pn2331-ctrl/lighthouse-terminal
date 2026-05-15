@@ -1,0 +1,31 @@
+occupation_name,soc_code,task_count,avg_risk_score,high_risk_task_count,risk_level,sample_reason
+Bookkeeping Clerk,43-3031.00,28,0.856,26,High,Highly routine data entry and processing that AI can perform more efficiently than humans.
+Medical Coder,29-2072.00,17,0.776,14,High,This is a rule-based classification task that follows standardized algorithms and can be automated with high accuracy.
+Customer Service Representative,43-4051.00,13,0.738,10,High,"Phone interactions can be automated with advanced AI voice systems, though complex complaints still need human nuance."
+Warehouse Worker,53-7065.00,30,0.687,20,High,Routine data entry task that can be easily automated with digital systems.
+Marketing Specialist,13-1161.00,13,0.638,8,Medium,"AI excels at data visualization and can generate written summaries, though complex interpretation may still require human insight."
+SFE Analyst,13-1161.00,13,0.631,7,Medium,"AI can generate reports and visualizations from data, though complex interpretation and narrative creation may still benefit from human oversight."
+Administrative Assistant,43-6014.00,31,0.629,19,Medium,"Voice AI and call routing systems can handle routine calls, though complex inquiries still need human judgment."
+Food Service Worker,35-3023.00,28,0.618,14,Medium,Payment processing and change calculation are highly automatable through digital payment systems and POS machines.
+Paralegal,23-2011.00,14,0.614,8,Medium,Document preparation and filing system organization are highly structured tasks that AI can perform efficiently with minimal human oversight.
+Junior Data Analyst,15-2051.01,17,0.612,7,Medium,Report generation from structured data is highly automatable with current AI and BI tools.
+HR Specialist,13-1071.00,26,0.612,13,Medium,AI can interpret standard policies but complex legal nuances and contextual explanations often require human judgment.
+Graphic Designer,27-1024.00,19,0.605,8,Medium,Data entry and basic layout creation following specifications is highly routine and rule-based.
+Sales Representative,41-3091.00,15,0.58,8,Medium,AI chatbots can handle routine inquiries but complex customer questions still require human judgment and relationship management.
+Accountant,13-2011.00,29,0.576,15,Medium,"AI can generate structured reports from audit data, though complex findings may need human interpretation."
+Security Guard,33-9032.00,14,0.564,7,Medium,Routine physical task that can be automated with smart locks and access control systems.
+Retail Salesperson,41-2031.00,24,0.554,10,Medium,"Requires emotional intelligence, reading social cues, and complex human interaction that AI cannot fully replicate in physical retail settings."
+Financial Analyst,13-2051.00,26,0.523,11,Medium,"Requires complex judgment, client relationship skills, and contextual understanding of business situations beyond pure data analysis."
+Operations Manager,11-1021.00,17,0.506,5,Medium,"AI can analyze data patterns and identify performance metrics, but strategic interpretation and improvement recommendations still benefit from human judgment."
+Heavy Truck Driver,53-3032.00,29,0.49,10,Medium,Document verification is highly automatable through optical character recognition and rule-based validation systems.
+Software Developer,15-1252.00,17,0.465,5,Medium,"Requires complex judgment about business needs, technical constraints, and human factors that AI struggles with currently."
+Project Manager,11-9199.01,27,0.433,5,Medium,Requires complex strategic thinking and understanding of business context that AI cannot fully replicate independently.
+Construction Laborer,47-2061.00,27,0.426,3,Medium,Requires physical presence and safety judgment but involves routine monitoring that could be partially automated with sensors.
+Childcare Worker,39-9011.00,24,0.408,5,Medium,"Requires constant human judgment, physical presence, and real-time assessment of dynamic safety situations with children."
+Auto Mechanic,49-3023.00,30,0.397,4,Low,"Visual inspection requires physical presence and complex judgment about damage severity, though AI could assist with pattern recognition and documentation."
+Elementary School Teacher,25-2021.00,38,0.374,8,Low,"Requires complex human interaction, emotional intelligence, and real-time adaptation to student responses and needs."
+Social Worker,21-1021.00,21,0.362,4,Low,Record keeping and report generation can be largely automated with AI systems that organize and synthesize case information.
+Registered Nurse,29-1141.00,27,0.319,3,Low,"While data entry is automatable, interpreting context and ensuring accuracy in complex medical situations requires human judgment."
+Plumber,47-2152.00,30,0.297,3,Low,"Requires physical presence, manual dexterity, and safety judgment in potentially hazardous situations."
+Home Health Aide,31-1121.00,17,0.276,1,Low,"Record-keeping can be largely automated through digital systems, though human judgment is needed for observation interpretation."
+Electrician,47-2111.00,21,0.267,2,Low,"AI can assist with code compliance checking and basic layout, but requires human judgment for site-specific conditions and safety interpretation."

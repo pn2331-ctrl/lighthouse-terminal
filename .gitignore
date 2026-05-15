@@ -1,0 +1,13 @@
+# Raw BLS source downloads — large files, download separately per README
+oesm24nat/
+oesm24nat.zip
+
+# Scratch notebooks
+Untitled.ipynb
+Untitled1.ipynb
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store

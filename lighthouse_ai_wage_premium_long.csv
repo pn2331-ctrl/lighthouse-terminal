@@ -1,0 +1,91 @@
+occupation_name,soc_code,collar_type,median_annual_wage_2024,impact_type,percentage
+Bookkeeping Clerk,43-3031.00,White Collar,49210.0,AI Takes Over (%),0.821
+Graphic Designer,27-1024.00,White Collar,61300.0,AI Takes Over (%),0.737
+Medical Coder,29-2072.00,White Collar,50250.0,AI Takes Over (%),0.706
+Marketing Specialist,13-1161.00,White Collar,76950.0,AI Takes Over (%),0.692
+Customer Service Representative,43-4051.00,Blue Collar,42830.0,AI Takes Over (%),0.538
+Sales Representative,41-3091.00,White Collar,66260.0,AI Takes Over (%),0.533
+Administrative Assistant,43-6014.00,Blue Collar,46290.0,AI Takes Over (%),0.484
+HR Specialist,13-1071.00,White Collar,72910.0,AI Takes Over (%),0.423
+Junior Data Analyst,15-2051.01,White Collar,112590.0,AI Takes Over (%),0.353
+Retail Salesperson,41-2031.00,Blue Collar,34580.0,AI Takes Over (%),0.292
+Warehouse Worker,53-7065.00,Blue Collar,37090.0,AI Takes Over (%),0.2
+Software Developer,15-1252.00,White Collar,133080.0,AI Takes Over (%),0.176
+Project Manager,11-9199.01,White Collar,136550.0,AI Takes Over (%),0.148
+Security Guard,33-9032.00,Blue Collar,38370.0,AI Takes Over (%),0.143
+Paralegal,23-2011.00,White Collar,61010.0,AI Takes Over (%),0.143
+Accountant,13-2011.00,White Collar,81680.0,AI Takes Over (%),0.138
+Operations Manager,11-1021.00,White Collar,102950.0,AI Takes Over (%),0.118
+Financial Analyst,13-2051.00,White Collar,101350.0,AI Takes Over (%),0.115
+SFE Analyst,13-1161.00,White Collar,76950.0,AI Takes Over (%),0.077
+Heavy Truck Driver,53-3032.00,Blue Collar,57440.0,AI Takes Over (%),0.069
+Plumber,47-2152.00,Blue Collar,62970.0,AI Takes Over (%),0.067
+Electrician,47-2111.00,Blue Collar,62350.0,AI Takes Over (%),0.048
+Childcare Worker,39-9011.00,Blue Collar,32050.0,AI Takes Over (%),0.0
+Home Health Aide,31-1121.00,Blue Collar,,AI Takes Over (%),0.0
+Food Service Worker,35-3023.00,Blue Collar,30480.0,AI Takes Over (%),0.0
+Registered Nurse,29-1141.00,Blue Collar,93600.0,AI Takes Over (%),0.0
+Elementary School Teacher,25-2021.00,Blue Collar,62340.0,AI Takes Over (%),0.0
+Construction Laborer,47-2061.00,Blue Collar,46730.0,AI Takes Over (%),0.0
+Social Worker,21-1021.00,White Collar,58570.0,AI Takes Over (%),0.0
+Auto Mechanic,49-3023.00,Blue Collar,49670.0,AI Takes Over (%),0.0
+Bookkeeping Clerk,43-3031.00,White Collar,49210.0,AI Assists (%),0.179
+Graphic Designer,27-1024.00,White Collar,61300.0,AI Assists (%),0.105
+Medical Coder,29-2072.00,White Collar,50250.0,AI Assists (%),0.235
+Marketing Specialist,13-1161.00,White Collar,76950.0,AI Assists (%),0.154
+Customer Service Representative,43-4051.00,Blue Collar,42830.0,AI Assists (%),0.462
+Sales Representative,41-3091.00,White Collar,66260.0,AI Assists (%),0.2
+Administrative Assistant,43-6014.00,Blue Collar,46290.0,AI Assists (%),0.323
+HR Specialist,13-1071.00,White Collar,72910.0,AI Assists (%),0.462
+Junior Data Analyst,15-2051.01,White Collar,112590.0,AI Assists (%),0.588
+Retail Salesperson,41-2031.00,Blue Collar,34580.0,AI Assists (%),0.375
+Warehouse Worker,53-7065.00,Blue Collar,37090.0,AI Assists (%),0.233
+Software Developer,15-1252.00,White Collar,133080.0,AI Assists (%),0.412
+Project Manager,11-9199.01,White Collar,136550.0,AI Assists (%),0.778
+Security Guard,33-9032.00,Blue Collar,38370.0,AI Assists (%),0.357
+Paralegal,23-2011.00,White Collar,61010.0,AI Assists (%),0.5
+Accountant,13-2011.00,White Collar,81680.0,AI Assists (%),0.552
+Operations Manager,11-1021.00,White Collar,102950.0,AI Assists (%),0.471
+Financial Analyst,13-2051.00,White Collar,101350.0,AI Assists (%),0.654
+SFE Analyst,13-1161.00,White Collar,76950.0,AI Assists (%),0.769
+Heavy Truck Driver,53-3032.00,Blue Collar,57440.0,AI Assists (%),0.276
+Plumber,47-2152.00,Blue Collar,62970.0,AI Assists (%),0.167
+Electrician,47-2111.00,Blue Collar,62350.0,AI Assists (%),0.381
+Childcare Worker,39-9011.00,Blue Collar,32050.0,AI Assists (%),0.333
+Home Health Aide,31-1121.00,Blue Collar,,AI Assists (%),0.353
+Food Service Worker,35-3023.00,Blue Collar,30480.0,AI Assists (%),0.286
+Registered Nurse,29-1141.00,Blue Collar,93600.0,AI Assists (%),0.556
+Elementary School Teacher,25-2021.00,Blue Collar,62340.0,AI Assists (%),0.395
+Construction Laborer,47-2061.00,Blue Collar,46730.0,AI Assists (%),0.074
+Social Worker,21-1021.00,White Collar,58570.0,AI Assists (%),0.381
+Auto Mechanic,49-3023.00,Blue Collar,49670.0,AI Assists (%),0.267
+Bookkeeping Clerk,43-3031.00,White Collar,49210.0,Human Only (%),0.0
+Graphic Designer,27-1024.00,White Collar,61300.0,Human Only (%),0.158
+Medical Coder,29-2072.00,White Collar,50250.0,Human Only (%),0.059
+Marketing Specialist,13-1161.00,White Collar,76950.0,Human Only (%),0.154
+Customer Service Representative,43-4051.00,Blue Collar,42830.0,Human Only (%),0.0
+Sales Representative,41-3091.00,White Collar,66260.0,Human Only (%),0.267
+Administrative Assistant,43-6014.00,Blue Collar,46290.0,Human Only (%),0.194
+HR Specialist,13-1071.00,White Collar,72910.0,Human Only (%),0.115
+Junior Data Analyst,15-2051.01,White Collar,112590.0,Human Only (%),0.059
+Retail Salesperson,41-2031.00,Blue Collar,34580.0,Human Only (%),0.333
+Warehouse Worker,53-7065.00,Blue Collar,37090.0,Human Only (%),0.567
+Software Developer,15-1252.00,White Collar,133080.0,Human Only (%),0.412
+Project Manager,11-9199.01,White Collar,136550.0,Human Only (%),0.074
+Security Guard,33-9032.00,Blue Collar,38370.0,Human Only (%),0.5
+Paralegal,23-2011.00,White Collar,61010.0,Human Only (%),0.357
+Accountant,13-2011.00,White Collar,81680.0,Human Only (%),0.31
+Operations Manager,11-1021.00,White Collar,102950.0,Human Only (%),0.412
+Financial Analyst,13-2051.00,White Collar,101350.0,Human Only (%),0.231
+SFE Analyst,13-1161.00,White Collar,76950.0,Human Only (%),0.154
+Heavy Truck Driver,53-3032.00,Blue Collar,57440.0,Human Only (%),0.655
+Plumber,47-2152.00,Blue Collar,62970.0,Human Only (%),0.767
+Electrician,47-2111.00,Blue Collar,62350.0,Human Only (%),0.571
+Childcare Worker,39-9011.00,Blue Collar,32050.0,Human Only (%),0.667
+Home Health Aide,31-1121.00,Blue Collar,,Human Only (%),0.647
+Food Service Worker,35-3023.00,Blue Collar,30480.0,Human Only (%),0.714
+Registered Nurse,29-1141.00,Blue Collar,93600.0,Human Only (%),0.444
+Elementary School Teacher,25-2021.00,Blue Collar,62340.0,Human Only (%),0.605
+Construction Laborer,47-2061.00,Blue Collar,46730.0,Human Only (%),0.926
+Social Worker,21-1021.00,White Collar,58570.0,Human Only (%),0.619
+Auto Mechanic,49-3023.00,Blue Collar,49670.0,Human Only (%),0.733

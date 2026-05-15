@@ -1,0 +1,391 @@
+occupation_name,soc_code,eci_group,year,annual_wage_growth_pct
+HR Specialist,13-1071.00,"Management, business, and financial occupations",2012,1.7
+HR Specialist,13-1071.00,"Management, business, and financial occupations",2013,2.3
+HR Specialist,13-1071.00,"Management, business, and financial occupations",2014,2.3
+HR Specialist,13-1071.00,"Management, business, and financial occupations",2015,2.8
+HR Specialist,13-1071.00,"Management, business, and financial occupations",2016,2.4
+HR Specialist,13-1071.00,"Management, business, and financial occupations",2017,2.3
+HR Specialist,13-1071.00,"Management, business, and financial occupations",2018,2.7
+HR Specialist,13-1071.00,"Management, business, and financial occupations",2019,2.5
+HR Specialist,13-1071.00,"Management, business, and financial occupations",2020,1.7
+HR Specialist,13-1071.00,"Management, business, and financial occupations",2021,3.6
+HR Specialist,13-1071.00,"Management, business, and financial occupations",2022,3.9
+HR Specialist,13-1071.00,"Management, business, and financial occupations",2023,3.8
+HR Specialist,13-1071.00,"Management, business, and financial occupations",2024,3.4
+Junior Data Analyst,15-2051.01,Professional and related occupations,2012,1.7
+Junior Data Analyst,15-2051.01,Professional and related occupations,2013,1.5
+Junior Data Analyst,15-2051.01,Professional and related occupations,2014,1.8
+Junior Data Analyst,15-2051.01,Professional and related occupations,2015,1.9
+Junior Data Analyst,15-2051.01,Professional and related occupations,2016,1.7
+Junior Data Analyst,15-2051.01,Professional and related occupations,2017,2.2
+Junior Data Analyst,15-2051.01,Professional and related occupations,2018,2.5
+Junior Data Analyst,15-2051.01,Professional and related occupations,2019,2.4
+Junior Data Analyst,15-2051.01,Professional and related occupations,2020,2.0
+Junior Data Analyst,15-2051.01,Professional and related occupations,2021,3.3
+Junior Data Analyst,15-2051.01,Professional and related occupations,2022,4.6
+Junior Data Analyst,15-2051.01,Professional and related occupations,2023,4.4
+Junior Data Analyst,15-2051.01,Professional and related occupations,2024,3.8
+Marketing Specialist,13-1161.00,Sales and related occupations,2012,2.1
+Marketing Specialist,13-1161.00,Sales and related occupations,2013,2.6
+Marketing Specialist,13-1161.00,Sales and related occupations,2014,2.8
+Marketing Specialist,13-1161.00,Sales and related occupations,2015,1.2
+Marketing Specialist,13-1161.00,Sales and related occupations,2016,1.2
+Marketing Specialist,13-1161.00,Sales and related occupations,2017,3.0
+Marketing Specialist,13-1161.00,Sales and related occupations,2018,4.5
+Marketing Specialist,13-1161.00,Sales and related occupations,2019,3.3
+Marketing Specialist,13-1161.00,Sales and related occupations,2020,4.2
+Marketing Specialist,13-1161.00,Sales and related occupations,2021,6.1
+Marketing Specialist,13-1161.00,Sales and related occupations,2022,6.8
+Marketing Specialist,13-1161.00,Sales and related occupations,2023,3.9
+Marketing Specialist,13-1161.00,Sales and related occupations,2024,2.5
+Sales Representative,41-3091.00,Sales and related occupations,2012,2.1
+Sales Representative,41-3091.00,Sales and related occupations,2013,2.6
+Sales Representative,41-3091.00,Sales and related occupations,2014,2.8
+Sales Representative,41-3091.00,Sales and related occupations,2015,1.2
+Sales Representative,41-3091.00,Sales and related occupations,2016,1.2
+Sales Representative,41-3091.00,Sales and related occupations,2017,3.0
+Sales Representative,41-3091.00,Sales and related occupations,2018,4.5
+Sales Representative,41-3091.00,Sales and related occupations,2019,3.3
+Sales Representative,41-3091.00,Sales and related occupations,2020,4.2
+Sales Representative,41-3091.00,Sales and related occupations,2021,6.1
+Sales Representative,41-3091.00,Sales and related occupations,2022,6.8
+Sales Representative,41-3091.00,Sales and related occupations,2023,3.9
+Sales Representative,41-3091.00,Sales and related occupations,2024,2.5
+SFE Analyst,13-1161.00,Professional and related occupations,2012,1.7
+SFE Analyst,13-1161.00,Professional and related occupations,2013,1.5
+SFE Analyst,13-1161.00,Professional and related occupations,2014,1.8
+SFE Analyst,13-1161.00,Professional and related occupations,2015,1.9
+SFE Analyst,13-1161.00,Professional and related occupations,2016,1.7
+SFE Analyst,13-1161.00,Professional and related occupations,2017,2.2
+SFE Analyst,13-1161.00,Professional and related occupations,2018,2.5
+SFE Analyst,13-1161.00,Professional and related occupations,2019,2.4
+SFE Analyst,13-1161.00,Professional and related occupations,2020,2.0
+SFE Analyst,13-1161.00,Professional and related occupations,2021,3.3
+SFE Analyst,13-1161.00,Professional and related occupations,2022,4.6
+SFE Analyst,13-1161.00,Professional and related occupations,2023,4.4
+SFE Analyst,13-1161.00,Professional and related occupations,2024,3.8
+Bookkeeping Clerk,43-3031.00,Office and administrative support occupations,2012,1.7
+Bookkeeping Clerk,43-3031.00,Office and administrative support occupations,2013,1.9
+Bookkeeping Clerk,43-3031.00,Office and administrative support occupations,2014,2.1
+Bookkeeping Clerk,43-3031.00,Office and administrative support occupations,2015,2.4
+Bookkeeping Clerk,43-3031.00,Office and administrative support occupations,2016,3.0
+Bookkeeping Clerk,43-3031.00,Office and administrative support occupations,2017,2.5
+Bookkeeping Clerk,43-3031.00,Office and administrative support occupations,2018,3.5
+Bookkeeping Clerk,43-3031.00,Office and administrative support occupations,2019,3.1
+Bookkeeping Clerk,43-3031.00,Office and administrative support occupations,2020,2.8
+Bookkeeping Clerk,43-3031.00,Office and administrative support occupations,2021,4.5
+Bookkeeping Clerk,43-3031.00,Office and administrative support occupations,2022,5.6
+Bookkeeping Clerk,43-3031.00,Office and administrative support occupations,2023,4.4
+Bookkeeping Clerk,43-3031.00,Office and administrative support occupations,2024,3.9
+Accountant,13-2011.00,"Management, business, and financial occupations",2012,1.7
+Accountant,13-2011.00,"Management, business, and financial occupations",2013,2.3
+Accountant,13-2011.00,"Management, business, and financial occupations",2014,2.3
+Accountant,13-2011.00,"Management, business, and financial occupations",2015,2.8
+Accountant,13-2011.00,"Management, business, and financial occupations",2016,2.4
+Accountant,13-2011.00,"Management, business, and financial occupations",2017,2.3
+Accountant,13-2011.00,"Management, business, and financial occupations",2018,2.7
+Accountant,13-2011.00,"Management, business, and financial occupations",2019,2.5
+Accountant,13-2011.00,"Management, business, and financial occupations",2020,1.7
+Accountant,13-2011.00,"Management, business, and financial occupations",2021,3.6
+Accountant,13-2011.00,"Management, business, and financial occupations",2022,3.9
+Accountant,13-2011.00,"Management, business, and financial occupations",2023,3.8
+Accountant,13-2011.00,"Management, business, and financial occupations",2024,3.4
+Operations Manager,11-1021.00,"Management, business, and financial occupations",2012,1.7
+Operations Manager,11-1021.00,"Management, business, and financial occupations",2013,2.3
+Operations Manager,11-1021.00,"Management, business, and financial occupations",2014,2.3
+Operations Manager,11-1021.00,"Management, business, and financial occupations",2015,2.8
+Operations Manager,11-1021.00,"Management, business, and financial occupations",2016,2.4
+Operations Manager,11-1021.00,"Management, business, and financial occupations",2017,2.3
+Operations Manager,11-1021.00,"Management, business, and financial occupations",2018,2.7
+Operations Manager,11-1021.00,"Management, business, and financial occupations",2019,2.5
+Operations Manager,11-1021.00,"Management, business, and financial occupations",2020,1.7
+Operations Manager,11-1021.00,"Management, business, and financial occupations",2021,3.6
+Operations Manager,11-1021.00,"Management, business, and financial occupations",2022,3.9
+Operations Manager,11-1021.00,"Management, business, and financial occupations",2023,3.8
+Operations Manager,11-1021.00,"Management, business, and financial occupations",2024,3.4
+Software Developer,15-1252.00,Professional and related occupations,2012,1.7
+Software Developer,15-1252.00,Professional and related occupations,2013,1.5
+Software Developer,15-1252.00,Professional and related occupations,2014,1.8
+Software Developer,15-1252.00,Professional and related occupations,2015,1.9
+Software Developer,15-1252.00,Professional and related occupations,2016,1.7
+Software Developer,15-1252.00,Professional and related occupations,2017,2.2
+Software Developer,15-1252.00,Professional and related occupations,2018,2.5
+Software Developer,15-1252.00,Professional and related occupations,2019,2.4
+Software Developer,15-1252.00,Professional and related occupations,2020,2.0
+Software Developer,15-1252.00,Professional and related occupations,2021,3.3
+Software Developer,15-1252.00,Professional and related occupations,2022,4.6
+Software Developer,15-1252.00,Professional and related occupations,2023,4.4
+Software Developer,15-1252.00,Professional and related occupations,2024,3.8
+Financial Analyst,13-2051.00,"Management, business, and financial occupations",2012,1.7
+Financial Analyst,13-2051.00,"Management, business, and financial occupations",2013,2.3
+Financial Analyst,13-2051.00,"Management, business, and financial occupations",2014,2.3
+Financial Analyst,13-2051.00,"Management, business, and financial occupations",2015,2.8
+Financial Analyst,13-2051.00,"Management, business, and financial occupations",2016,2.4
+Financial Analyst,13-2051.00,"Management, business, and financial occupations",2017,2.3
+Financial Analyst,13-2051.00,"Management, business, and financial occupations",2018,2.7
+Financial Analyst,13-2051.00,"Management, business, and financial occupations",2019,2.5
+Financial Analyst,13-2051.00,"Management, business, and financial occupations",2020,1.7
+Financial Analyst,13-2051.00,"Management, business, and financial occupations",2021,3.6
+Financial Analyst,13-2051.00,"Management, business, and financial occupations",2022,3.9
+Financial Analyst,13-2051.00,"Management, business, and financial occupations",2023,3.8
+Financial Analyst,13-2051.00,"Management, business, and financial occupations",2024,3.4
+Paralegal,23-2011.00,Professional and related occupations,2012,1.7
+Paralegal,23-2011.00,Professional and related occupations,2013,1.5
+Paralegal,23-2011.00,Professional and related occupations,2014,1.8
+Paralegal,23-2011.00,Professional and related occupations,2015,1.9
+Paralegal,23-2011.00,Professional and related occupations,2016,1.7
+Paralegal,23-2011.00,Professional and related occupations,2017,2.2
+Paralegal,23-2011.00,Professional and related occupations,2018,2.5
+Paralegal,23-2011.00,Professional and related occupations,2019,2.4
+Paralegal,23-2011.00,Professional and related occupations,2020,2.0
+Paralegal,23-2011.00,Professional and related occupations,2021,3.3
+Paralegal,23-2011.00,Professional and related occupations,2022,4.6
+Paralegal,23-2011.00,Professional and related occupations,2023,4.4
+Paralegal,23-2011.00,Professional and related occupations,2024,3.8
+Medical Coder,29-2072.00,Professional and related occupations,2012,1.7
+Medical Coder,29-2072.00,Professional and related occupations,2013,1.5
+Medical Coder,29-2072.00,Professional and related occupations,2014,1.8
+Medical Coder,29-2072.00,Professional and related occupations,2015,1.9
+Medical Coder,29-2072.00,Professional and related occupations,2016,1.7
+Medical Coder,29-2072.00,Professional and related occupations,2017,2.2
+Medical Coder,29-2072.00,Professional and related occupations,2018,2.5
+Medical Coder,29-2072.00,Professional and related occupations,2019,2.4
+Medical Coder,29-2072.00,Professional and related occupations,2020,2.0
+Medical Coder,29-2072.00,Professional and related occupations,2021,3.3
+Medical Coder,29-2072.00,Professional and related occupations,2022,4.6
+Medical Coder,29-2072.00,Professional and related occupations,2023,4.4
+Medical Coder,29-2072.00,Professional and related occupations,2024,3.8
+Social Worker,21-1021.00,Professional and related occupations,2012,1.7
+Social Worker,21-1021.00,Professional and related occupations,2013,1.5
+Social Worker,21-1021.00,Professional and related occupations,2014,1.8
+Social Worker,21-1021.00,Professional and related occupations,2015,1.9
+Social Worker,21-1021.00,Professional and related occupations,2016,1.7
+Social Worker,21-1021.00,Professional and related occupations,2017,2.2
+Social Worker,21-1021.00,Professional and related occupations,2018,2.5
+Social Worker,21-1021.00,Professional and related occupations,2019,2.4
+Social Worker,21-1021.00,Professional and related occupations,2020,2.0
+Social Worker,21-1021.00,Professional and related occupations,2021,3.3
+Social Worker,21-1021.00,Professional and related occupations,2022,4.6
+Social Worker,21-1021.00,Professional and related occupations,2023,4.4
+Social Worker,21-1021.00,Professional and related occupations,2024,3.8
+Graphic Designer,27-1024.00,Professional and related occupations,2012,1.7
+Graphic Designer,27-1024.00,Professional and related occupations,2013,1.5
+Graphic Designer,27-1024.00,Professional and related occupations,2014,1.8
+Graphic Designer,27-1024.00,Professional and related occupations,2015,1.9
+Graphic Designer,27-1024.00,Professional and related occupations,2016,1.7
+Graphic Designer,27-1024.00,Professional and related occupations,2017,2.2
+Graphic Designer,27-1024.00,Professional and related occupations,2018,2.5
+Graphic Designer,27-1024.00,Professional and related occupations,2019,2.4
+Graphic Designer,27-1024.00,Professional and related occupations,2020,2.0
+Graphic Designer,27-1024.00,Professional and related occupations,2021,3.3
+Graphic Designer,27-1024.00,Professional and related occupations,2022,4.6
+Graphic Designer,27-1024.00,Professional and related occupations,2023,4.4
+Graphic Designer,27-1024.00,Professional and related occupations,2024,3.8
+Project Manager,11-9199.01,"Management, business, and financial occupations",2012,1.7
+Project Manager,11-9199.01,"Management, business, and financial occupations",2013,2.3
+Project Manager,11-9199.01,"Management, business, and financial occupations",2014,2.3
+Project Manager,11-9199.01,"Management, business, and financial occupations",2015,2.8
+Project Manager,11-9199.01,"Management, business, and financial occupations",2016,2.4
+Project Manager,11-9199.01,"Management, business, and financial occupations",2017,2.3
+Project Manager,11-9199.01,"Management, business, and financial occupations",2018,2.7
+Project Manager,11-9199.01,"Management, business, and financial occupations",2019,2.5
+Project Manager,11-9199.01,"Management, business, and financial occupations",2020,1.7
+Project Manager,11-9199.01,"Management, business, and financial occupations",2021,3.6
+Project Manager,11-9199.01,"Management, business, and financial occupations",2022,3.9
+Project Manager,11-9199.01,"Management, business, and financial occupations",2023,3.8
+Project Manager,11-9199.01,"Management, business, and financial occupations",2024,3.4
+Registered Nurse,29-1141.00,Professional and related occupations,2012,1.7
+Registered Nurse,29-1141.00,Professional and related occupations,2013,1.5
+Registered Nurse,29-1141.00,Professional and related occupations,2014,1.8
+Registered Nurse,29-1141.00,Professional and related occupations,2015,1.9
+Registered Nurse,29-1141.00,Professional and related occupations,2016,1.7
+Registered Nurse,29-1141.00,Professional and related occupations,2017,2.2
+Registered Nurse,29-1141.00,Professional and related occupations,2018,2.5
+Registered Nurse,29-1141.00,Professional and related occupations,2019,2.4
+Registered Nurse,29-1141.00,Professional and related occupations,2020,2.0
+Registered Nurse,29-1141.00,Professional and related occupations,2021,3.3
+Registered Nurse,29-1141.00,Professional and related occupations,2022,4.6
+Registered Nurse,29-1141.00,Professional and related occupations,2023,4.4
+Registered Nurse,29-1141.00,Professional and related occupations,2024,3.8
+Retail Salesperson,41-2031.00,Sales and related occupations,2012,2.1
+Retail Salesperson,41-2031.00,Sales and related occupations,2013,2.6
+Retail Salesperson,41-2031.00,Sales and related occupations,2014,2.8
+Retail Salesperson,41-2031.00,Sales and related occupations,2015,1.2
+Retail Salesperson,41-2031.00,Sales and related occupations,2016,1.2
+Retail Salesperson,41-2031.00,Sales and related occupations,2017,3.0
+Retail Salesperson,41-2031.00,Sales and related occupations,2018,4.5
+Retail Salesperson,41-2031.00,Sales and related occupations,2019,3.3
+Retail Salesperson,41-2031.00,Sales and related occupations,2020,4.2
+Retail Salesperson,41-2031.00,Sales and related occupations,2021,6.1
+Retail Salesperson,41-2031.00,Sales and related occupations,2022,6.8
+Retail Salesperson,41-2031.00,Sales and related occupations,2023,3.9
+Retail Salesperson,41-2031.00,Sales and related occupations,2024,2.5
+Customer Service Representative,43-4051.00,Office and administrative support occupations,2012,1.7
+Customer Service Representative,43-4051.00,Office and administrative support occupations,2013,1.9
+Customer Service Representative,43-4051.00,Office and administrative support occupations,2014,2.1
+Customer Service Representative,43-4051.00,Office and administrative support occupations,2015,2.4
+Customer Service Representative,43-4051.00,Office and administrative support occupations,2016,3.0
+Customer Service Representative,43-4051.00,Office and administrative support occupations,2017,2.5
+Customer Service Representative,43-4051.00,Office and administrative support occupations,2018,3.5
+Customer Service Representative,43-4051.00,Office and administrative support occupations,2019,3.1
+Customer Service Representative,43-4051.00,Office and administrative support occupations,2020,2.8
+Customer Service Representative,43-4051.00,Office and administrative support occupations,2021,4.5
+Customer Service Representative,43-4051.00,Office and administrative support occupations,2022,5.6
+Customer Service Representative,43-4051.00,Office and administrative support occupations,2023,4.4
+Customer Service Representative,43-4051.00,Office and administrative support occupations,2024,3.9
+Heavy Truck Driver,53-3032.00,Transportation and material moving occupations,2012,2.3
+Heavy Truck Driver,53-3032.00,Transportation and material moving occupations,2013,1.6
+Heavy Truck Driver,53-3032.00,Transportation and material moving occupations,2014,2.3
+Heavy Truck Driver,53-3032.00,Transportation and material moving occupations,2015,2.5
+Heavy Truck Driver,53-3032.00,Transportation and material moving occupations,2016,3.4
+Heavy Truck Driver,53-3032.00,Transportation and material moving occupations,2017,3.4
+Heavy Truck Driver,53-3032.00,Transportation and material moving occupations,2018,3.8
+Heavy Truck Driver,53-3032.00,Transportation and material moving occupations,2019,4.5
+Heavy Truck Driver,53-3032.00,Transportation and material moving occupations,2020,4.0
+Heavy Truck Driver,53-3032.00,Transportation and material moving occupations,2021,5.9
+Heavy Truck Driver,53-3032.00,Transportation and material moving occupations,2022,5.1
+Heavy Truck Driver,53-3032.00,Transportation and material moving occupations,2023,5.2
+Heavy Truck Driver,53-3032.00,Transportation and material moving occupations,2024,4.3
+Construction Laborer,47-2061.00,"Construction, and extraction, farming, fishing, and forestry occupations",2012,0.9
+Construction Laborer,47-2061.00,"Construction, and extraction, farming, fishing, and forestry occupations",2013,1.5
+Construction Laborer,47-2061.00,"Construction, and extraction, farming, fishing, and forestry occupations",2014,2.2
+Construction Laborer,47-2061.00,"Construction, and extraction, farming, fishing, and forestry occupations",2015,1.6
+Construction Laborer,47-2061.00,"Construction, and extraction, farming, fishing, and forestry occupations",2016,3.0
+Construction Laborer,47-2061.00,"Construction, and extraction, farming, fishing, and forestry occupations",2017,2.8
+Construction Laborer,47-2061.00,"Construction, and extraction, farming, fishing, and forestry occupations",2018,2.5
+Construction Laborer,47-2061.00,"Construction, and extraction, farming, fishing, and forestry occupations",2019,3.1
+Construction Laborer,47-2061.00,"Construction, and extraction, farming, fishing, and forestry occupations",2020,2.1
+Construction Laborer,47-2061.00,"Construction, and extraction, farming, fishing, and forestry occupations",2021,4.4
+Construction Laborer,47-2061.00,"Construction, and extraction, farming, fishing, and forestry occupations",2022,4.5
+Construction Laborer,47-2061.00,"Construction, and extraction, farming, fishing, and forestry occupations",2023,4.0
+Construction Laborer,47-2061.00,"Construction, and extraction, farming, fishing, and forestry occupations",2024,4.2
+Elementary School Teacher,25-2021.00,Professional and related occupations,2012,1.7
+Elementary School Teacher,25-2021.00,Professional and related occupations,2013,1.5
+Elementary School Teacher,25-2021.00,Professional and related occupations,2014,1.8
+Elementary School Teacher,25-2021.00,Professional and related occupations,2015,1.9
+Elementary School Teacher,25-2021.00,Professional and related occupations,2016,1.7
+Elementary School Teacher,25-2021.00,Professional and related occupations,2017,2.2
+Elementary School Teacher,25-2021.00,Professional and related occupations,2018,2.5
+Elementary School Teacher,25-2021.00,Professional and related occupations,2019,2.4
+Elementary School Teacher,25-2021.00,Professional and related occupations,2020,2.0
+Elementary School Teacher,25-2021.00,Professional and related occupations,2021,3.3
+Elementary School Teacher,25-2021.00,Professional and related occupations,2022,4.6
+Elementary School Teacher,25-2021.00,Professional and related occupations,2023,4.4
+Elementary School Teacher,25-2021.00,Professional and related occupations,2024,3.8
+Administrative Assistant,43-6014.00,Office and administrative support occupations,2012,1.7
+Administrative Assistant,43-6014.00,Office and administrative support occupations,2013,1.9
+Administrative Assistant,43-6014.00,Office and administrative support occupations,2014,2.1
+Administrative Assistant,43-6014.00,Office and administrative support occupations,2015,2.4
+Administrative Assistant,43-6014.00,Office and administrative support occupations,2016,3.0
+Administrative Assistant,43-6014.00,Office and administrative support occupations,2017,2.5
+Administrative Assistant,43-6014.00,Office and administrative support occupations,2018,3.5
+Administrative Assistant,43-6014.00,Office and administrative support occupations,2019,3.1
+Administrative Assistant,43-6014.00,Office and administrative support occupations,2020,2.8
+Administrative Assistant,43-6014.00,Office and administrative support occupations,2021,4.5
+Administrative Assistant,43-6014.00,Office and administrative support occupations,2022,5.6
+Administrative Assistant,43-6014.00,Office and administrative support occupations,2023,4.4
+Administrative Assistant,43-6014.00,Office and administrative support occupations,2024,3.9
+Home Health Aide,31-1120.00,Service occupations,2012,1.4
+Home Health Aide,31-1120.00,Service occupations,2013,1.3
+Home Health Aide,31-1120.00,Service occupations,2014,2.0
+Home Health Aide,31-1120.00,Service occupations,2015,1.7
+Home Health Aide,31-1120.00,Service occupations,2016,3.3
+Home Health Aide,31-1120.00,Service occupations,2017,3.0
+Home Health Aide,31-1120.00,Service occupations,2018,3.7
+Home Health Aide,31-1120.00,Service occupations,2019,3.8
+Home Health Aide,31-1120.00,Service occupations,2020,3.5
+Home Health Aide,31-1120.00,Service occupations,2021,7.1
+Home Health Aide,31-1120.00,Service occupations,2022,6.9
+Home Health Aide,31-1120.00,Service occupations,2023,4.5
+Home Health Aide,31-1120.00,Service occupations,2024,4.5
+Electrician,47-2111.00,"Installation, maintenance, and repair occupations",2012,1.5
+Electrician,47-2111.00,"Installation, maintenance, and repair occupations",2013,2.1
+Electrician,47-2111.00,"Installation, maintenance, and repair occupations",2014,2.0
+Electrician,47-2111.00,"Installation, maintenance, and repair occupations",2015,2.1
+Electrician,47-2111.00,"Installation, maintenance, and repair occupations",2016,2.0
+Electrician,47-2111.00,"Installation, maintenance, and repair occupations",2017,3.0
+Electrician,47-2111.00,"Installation, maintenance, and repair occupations",2018,2.1
+Electrician,47-2111.00,"Installation, maintenance, and repair occupations",2019,2.8
+Electrician,47-2111.00,"Installation, maintenance, and repair occupations",2020,3.1
+Electrician,47-2111.00,"Installation, maintenance, and repair occupations",2021,4.0
+Electrician,47-2111.00,"Installation, maintenance, and repair occupations",2022,4.7
+Electrician,47-2111.00,"Installation, maintenance, and repair occupations",2023,5.9
+Electrician,47-2111.00,"Installation, maintenance, and repair occupations",2024,4.5
+Food Service Worker,35-3023.00,Service occupations,2012,1.4
+Food Service Worker,35-3023.00,Service occupations,2013,1.3
+Food Service Worker,35-3023.00,Service occupations,2014,2.0
+Food Service Worker,35-3023.00,Service occupations,2015,1.7
+Food Service Worker,35-3023.00,Service occupations,2016,3.3
+Food Service Worker,35-3023.00,Service occupations,2017,3.0
+Food Service Worker,35-3023.00,Service occupations,2018,3.7
+Food Service Worker,35-3023.00,Service occupations,2019,3.8
+Food Service Worker,35-3023.00,Service occupations,2020,3.5
+Food Service Worker,35-3023.00,Service occupations,2021,7.1
+Food Service Worker,35-3023.00,Service occupations,2022,6.9
+Food Service Worker,35-3023.00,Service occupations,2023,4.5
+Food Service Worker,35-3023.00,Service occupations,2024,4.5
+Security Guard,33-9032.00,Service occupations,2012,1.4
+Security Guard,33-9032.00,Service occupations,2013,1.3
+Security Guard,33-9032.00,Service occupations,2014,2.0
+Security Guard,33-9032.00,Service occupations,2015,1.7
+Security Guard,33-9032.00,Service occupations,2016,3.3
+Security Guard,33-9032.00,Service occupations,2017,3.0
+Security Guard,33-9032.00,Service occupations,2018,3.7
+Security Guard,33-9032.00,Service occupations,2019,3.8
+Security Guard,33-9032.00,Service occupations,2020,3.5
+Security Guard,33-9032.00,Service occupations,2021,7.1
+Security Guard,33-9032.00,Service occupations,2022,6.9
+Security Guard,33-9032.00,Service occupations,2023,4.5
+Security Guard,33-9032.00,Service occupations,2024,4.5
+Warehouse Worker,53-7065.00,Transportation and material moving occupations,2012,2.3
+Warehouse Worker,53-7065.00,Transportation and material moving occupations,2013,1.6
+Warehouse Worker,53-7065.00,Transportation and material moving occupations,2014,2.3
+Warehouse Worker,53-7065.00,Transportation and material moving occupations,2015,2.5
+Warehouse Worker,53-7065.00,Transportation and material moving occupations,2016,3.4
+Warehouse Worker,53-7065.00,Transportation and material moving occupations,2017,3.4
+Warehouse Worker,53-7065.00,Transportation and material moving occupations,2018,3.8
+Warehouse Worker,53-7065.00,Transportation and material moving occupations,2019,4.5
+Warehouse Worker,53-7065.00,Transportation and material moving occupations,2020,4.0
+Warehouse Worker,53-7065.00,Transportation and material moving occupations,2021,5.9
+Warehouse Worker,53-7065.00,Transportation and material moving occupations,2022,5.1
+Warehouse Worker,53-7065.00,Transportation and material moving occupations,2023,5.2
+Warehouse Worker,53-7065.00,Transportation and material moving occupations,2024,4.3
+Childcare Worker,39-9011.00,Service occupations,2012,1.4
+Childcare Worker,39-9011.00,Service occupations,2013,1.3
+Childcare Worker,39-9011.00,Service occupations,2014,2.0
+Childcare Worker,39-9011.00,Service occupations,2015,1.7
+Childcare Worker,39-9011.00,Service occupations,2016,3.3
+Childcare Worker,39-9011.00,Service occupations,2017,3.0
+Childcare Worker,39-9011.00,Service occupations,2018,3.7
+Childcare Worker,39-9011.00,Service occupations,2019,3.8
+Childcare Worker,39-9011.00,Service occupations,2020,3.5
+Childcare Worker,39-9011.00,Service occupations,2021,7.1
+Childcare Worker,39-9011.00,Service occupations,2022,6.9
+Childcare Worker,39-9011.00,Service occupations,2023,4.5
+Childcare Worker,39-9011.00,Service occupations,2024,4.5
+Plumber,47-2152.00,"Construction, and extraction, farming, fishing, and forestry occupations",2012,0.9
+Plumber,47-2152.00,"Construction, and extraction, farming, fishing, and forestry occupations",2013,1.5
+Plumber,47-2152.00,"Construction, and extraction, farming, fishing, and forestry occupations",2014,2.2
+Plumber,47-2152.00,"Construction, and extraction, farming, fishing, and forestry occupations",2015,1.6
+Plumber,47-2152.00,"Construction, and extraction, farming, fishing, and forestry occupations",2016,3.0
+Plumber,47-2152.00,"Construction, and extraction, farming, fishing, and forestry occupations",2017,2.8
+Plumber,47-2152.00,"Construction, and extraction, farming, fishing, and forestry occupations",2018,2.5
+Plumber,47-2152.00,"Construction, and extraction, farming, fishing, and forestry occupations",2019,3.1
+Plumber,47-2152.00,"Construction, and extraction, farming, fishing, and forestry occupations",2020,2.1
+Plumber,47-2152.00,"Construction, and extraction, farming, fishing, and forestry occupations",2021,4.4
+Plumber,47-2152.00,"Construction, and extraction, farming, fishing, and forestry occupations",2022,4.5
+Plumber,47-2152.00,"Construction, and extraction, farming, fishing, and forestry occupations",2023,4.0
+Plumber,47-2152.00,"Construction, and extraction, farming, fishing, and forestry occupations",2024,4.2
+Auto Mechanic,49-3023.00,"Installation, maintenance, and repair occupations",2012,1.5
+Auto Mechanic,49-3023.00,"Installation, maintenance, and repair occupations",2013,2.1
+Auto Mechanic,49-3023.00,"Installation, maintenance, and repair occupations",2014,2.0
+Auto Mechanic,49-3023.00,"Installation, maintenance, and repair occupations",2015,2.1
+Auto Mechanic,49-3023.00,"Installation, maintenance, and repair occupations",2016,2.0
+Auto Mechanic,49-3023.00,"Installation, maintenance, and repair occupations",2017,3.0
+Auto Mechanic,49-3023.00,"Installation, maintenance, and repair occupations",2018,2.1
+Auto Mechanic,49-3023.00,"Installation, maintenance, and repair occupations",2019,2.8
+Auto Mechanic,49-3023.00,"Installation, maintenance, and repair occupations",2020,3.1
+Auto Mechanic,49-3023.00,"Installation, maintenance, and repair occupations",2021,4.0
+Auto Mechanic,49-3023.00,"Installation, maintenance, and repair occupations",2022,4.7
+Auto Mechanic,49-3023.00,"Installation, maintenance, and repair occupations",2023,5.9
+Auto Mechanic,49-3023.00,"Installation, maintenance, and repair occupations",2024,4.5
